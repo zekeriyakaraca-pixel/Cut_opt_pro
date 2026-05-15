@@ -1,0 +1,325 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║    CutOpt Pro v2.0 - SETUP HAZIRLAMA KILAVUZU                 ║
+║    (Geliştiriciler İçin)                                      ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+
+█ HIZLI BAŞLANGIÇ (5 DAKİKA)
+════════════════════════════════════════════════════════════════
+
+1. "SEN_BU_DOSYAYI_CALISTIR.bat" dosyasına çift tıklayın
+2. 10-15 dakika bekleyin
+3. RELEASE klasörü otomatik açılacak
+4. İçindeki dosyaları müşteriye gönderin
+
+TAMAM! 🎉
+
+
+█ İÇİNDE NE VAR? (Dosya Açıklamaları)
+════════════════════════════════════════════════════════════════
+
+GELİŞTİRİCİ DOSYALARI (projeyi build etmek için):
+────────────────────────────────────────────────────────────────
+📁 SEN_BU_DOSYAYI_CALISTIR.bat    ← TEK TIKLA SETUP HAZIRLA
+📁 RELEASE_BUILD.bat               ← Detaylı build scripti
+📁 build_exe.bat                   ← PyInstaller build
+
+📄 CutOptPro.spec                  ← PyInstaller yapılandırması
+📄 version_info.txt                ← Windows versiyon bilgisi
+📄 setup_script.iss                ← Inno Setup scripti
+
+🎨 create_icon.py                  ← Icon oluşturucu
+🎨 icon.ico                        ← Uygulama ikonu
+
+📖 BUILD_INSTRUCTIONS.md           ← Detaylı build rehberi
+📖 NASIL_KULLANILIR.txt            ← Bu dosya
+
+
+SON KULLANICI DOSYALARI (RELEASE klasöründe):
+────────────────────────────────────────────────────────────────
+📦 CutOptPro_v2.0_Setup.exe        ← ANA KURULUM DOSYASI
+📋 1_ONCELIKLE_OKU.txt              ← Hızlı başlangıç
+📋 README.txt                       ← Detaylı kılavuz
+📋 LICENSE.txt                      ← Lisans sözleşmesi
+📋 DAĞITIM_KILAVUZU.txt             ← Nasıl dağıtılacağı
+
+
+█ ADIM ADIM KULLANIM
+════════════════════════════════════════════════════════════════
+
+SENARYO 1: İLK KEZ SETUP HAZIRLAMAK
+────────────────────────────────────────────────────────────────
+
+1. Gerekli yazılımları kurun:
+   □ Python 3.10+ (https://www.python.org)
+   □ Proje bağımlılıkları: pip install -r requirements.txt
+   □ PyInstaller: pip install pyinstaller
+   □ Pillow: pip install pillow
+   □ Inno Setup (opsiyonel): https://jrsoftware.org/isdl.php
+
+2. "SEN_BU_DOSYAYI_CALISTIR.bat" dosyasını çalıştırın
+
+3. Bekleyin (10-15 dakika)
+
+4. RELEASE klasörü açılacak, dosyalar hazır!
+
+
+SENARYO 2: HIZLI TEST (Kurulum dosyası olmadan)
+────────────────────────────────────────────────────────────────
+
+1. "build_exe.bat" dosyasını çalıştırın
+2. dist\CutOptPro\CutOptPro.exe çalıştırılır
+3. Test edin
+
+
+SENARYO 3: SADECE KURULUM DOSYASI OLUŞTURMAK
+────────────────────────────────────────────────────────────────
+
+Önce build yapılmış olmalı (dist klasörü mevcut)
+
+Manuel:
+  → setup_script.iss dosyasına sağ tık
+  → "Compile" seçin (Inno Setup gerekli)
+
+Komut satırı:
+  → "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup_script.iss
+
+
+█ RELEASE KLASÖRÜ (Müşteriye Gönderilecek)
+════════════════════════════════════════════════════════════════
+
+RELEASE klasöründe şunlar var:
+
+✓ CutOptPro_v2.0_Setup.exe
+  → ANA DOSYA
+  → ~200 MB
+  → Müşteri bunu çalıştıracak
+
+✓ 1_ONCELIKLE_OKU.txt
+  → Müşteri önce bunu okusun
+  → Hızlı başlangıç: 3 adımda kurulum
+
+✓ README.txt
+  → Tam kullanım kılavuzu
+  → Özellikler, SSS, sorun giderme
+
+✓ LICENSE.txt
+  → Lisans sözleşmesi
+  → Trial/Standard/Professional planları
+
+✓ DAĞITIM_KILAVUZU.txt
+  → SİZİN İÇİN (geliştiriciler için)
+  → Müşteriye nasıl gönderilir
+  → Destek bilgileri
+
+
+█ MÜŞTERİYE NASIL GÖNDERİLİR?
+════════════════════════════════════════════════════════════════
+
+YÖNTEM 1 - ZIP ile E-posta/Drive:
+  1. RELEASE klasörünü sıkıştırın
+  2. Google Drive / Dropbox'a yükleyin veya e-posta ile gönderin
+  3. Müşteriye link gönderin
+
+YÖNTEM 2 - Sadece Setup Dosyası:
+  1. CutOptPro_v2.0_Setup.exe dosyasını gönderin
+  2. 1_ONCELIKLE_OKU.txt dosyasını gönderin
+  3. Müşteri bu iki dosyayla başlayabilir
+
+YÖNTEM 3 - USB/CD:
+  1. RELEASE klasörünü USB'ye kopyalayın
+  2. Müşteriye fiziksel olarak teslim edin
+
+
+█ MÜŞTERİYE SÖYLEYECEKLERİNİZ
+════════════════════════════════════════════════════════════════
+
+Kısa Mesaj:
+───────────────────────────────────────────────────────────────
+
+  "Merhaba,
+
+  CutOpt Pro kurulum dosyanız hazır!
+
+  1. CutOptPro_v2.0_Setup.exe dosyasını çalıştırın
+  2. Kurulum sihirbazını takip edin
+  3. 15 gün ücretsiz deneme ile başlayın
+
+  Yardım için: 1_ONCELIKLE_OKU.txt
+
+  İyi çalışmalar!"
+
+
+Detaylı Mesaj (e-posta için):
+───────────────────────────────────────────────────────────────
+
+  Konu: CutOpt Pro v2.0 - Kurulum Paketi
+
+  Sayın [Müşteri],
+
+  CutOpt Pro v2.0 kurulum paketiniz hazır!
+
+  PAKET İÇERİĞİ:
+  - CutOptPro_v2.0_Setup.exe (Ana kurulum)
+  - 1_ONCELIKLE_OKU.txt (Hızlı başlangıç)
+  - README.txt (Detaylı kılavuz)
+  - LICENSE.txt (Lisans bilgileri)
+
+  KURULUM:
+  1. Setup dosyasını çalıştırın
+  2. Sihirbazı takip edin (3 dakika)
+  3. Program otomatik açılacak
+
+  LİSANS:
+  - İlk 15 gün ücretsiz (Trial)
+  - Sınırlı özellikler: 5 proje, 100 parça (Excel/PDF kapalı)
+  - Trial sonunda Basic veya Professional lisans satın alabilirsiniz
+
+  SİSTEM:
+  - Windows 7+ (64-bit)
+  - 4 GB RAM
+  - Python gerekmez!
+
+  DESTEK:
+  - E-posta: info@cutopro.com
+  - Telefon: 0553 587 54 96
+
+  İyi çalışmalar!
+
+
+█ SORUN GİDERME (Sizin için)
+════════════════════════════════════════════════════════════════
+
+Problem: "PyInstaller bulunamadı"
+Çözüm:  pip install pyinstaller
+
+Problem: "Pillow bulunamadı"
+Çözüm:  pip install pillow
+
+Problem: Icon oluşturulamıyor
+Çözüm:  pip install pillow
+        python create_icon.py
+
+Problem: Build başarısız
+Çözüm:  build\CutOptPro\warn-CutOptPro.txt dosyasına bakın
+        Eksik modül varsa: pip install [modul_adi]
+
+Problem: Inno Setup bulunamadı
+Çözüm:  https://jrsoftware.org/isdl.php adresinden kurun
+        VEYA
+        Sadece dist\CutOptPro klasörünü gönderin (portable)
+
+Problem: Antivirüs setup'ı siliyor
+Çözüm:  - Windows Defender'ı geçici kapatın
+        - Build'den sonra antivirüs beyaz listesine ekleyin
+        - VirusTotal.com'da tarayın (müşteriye güven için)
+
+
+█ DOSYA BOYUTLARI
+════════════════════════════════════════════════════════════════
+
+CutOptPro_v2.0_Setup.exe     ~200 MB (sıkıştırılmış)
+dist\CutOptPro klasörü       ~480 MB
+RELEASE klasörü (tümü)       ~210 MB
+
+ZIP'lenmiş RELEASE klasörü   ~205 MB
+
+
+█ GÜVENLİK VE KOD İMZALAMA
+════════════════════════════════════════════════════════════════
+
+Setup dosyası dijital imzalanmamıştır!
+
+İmzalamak için (opsiyonel):
+  1. Code Signing Certificate satın alın
+  2. SignTool kullanın:
+     signtool sign /f sertifika.pfx /p sifre CutOptPro.exe
+
+Avantajları:
+  ✓ Antivirüs sorunları azalır
+  ✓ Windows SmartScreen uyarısı gelmez
+  ✓ Profesyonel görünüm
+
+Maliyeti:
+  ~$200-500/yıl (sertifika)
+
+
+█ SÜRÜM KONTROLÜ
+════════════════════════════════════════════════════════════════
+
+Her yeni build'de:
+  □ version_info.txt dosyasında versiyon güncelle
+  □ setup_script.iss dosyasında #define MyAppVersion güncelle
+  □ main.py dosyasında versiyon numarası güncelle (varsa)
+
+Örnek:
+  v2.0 → v2.1 (küçük güncelleme)
+  v2.0 → v3.0 (büyük güncelleme)
+
+
+█ TEST KONTROL LİSTESİ
+════════════════════════════════════════════════════════════════
+
+Build sonrası test edin:
+  □ CutOptPro.exe çalışıyor
+  □ Tüm menüler açılıyor
+  □ Proje oluşturma çalışıyor
+  □ Stok ekleme çalışıyor
+  □ Parça ekleme çalışıyor
+  □ Optimizasyon çalışıyor
+  □ Excel export çalışıyor
+  □ PDF export çalışıyor
+  □ Dil değiştirme çalışıyor
+  □ Lisans sistemi çalışıyor
+
+Kurulum dosyası test:
+  □ Setup kurulumu tamamlanıyor
+  □ Masaüstü kısayolu oluşuyor
+  □ Program başlatılıyor
+  □ Kaldırma (uninstall) çalışıyor
+
+
+█ REFERANS
+════════════════════════════════════════════════════════════════
+
+Detaylı bilgi için:
+  → BUILD_INSTRUCTIONS.md (teknik detaylar)
+  → RELEASE\DAĞITIM_KILAVUZU.txt (müşteri desteği)
+
+Online kaynaklar:
+  → PyInstaller: https://pyinstaller.org
+  → Inno Setup: https://jrsoftware.org
+  → PySide6: https://doc.qt.io/qtforpython
+
+
+█ ÖZET - NE YAPACAKSINIZ?
+════════════════════════════════════════════════════════════════
+
+1. GELİŞTİRİCİ (Siz):
+   ✓ "SEN_BU_DOSYAYI_CALISTIR.bat" çalıştırın
+   ✓ 15 dakika bekleyin
+   ✓ RELEASE klasörünü müşteriye gönderin
+
+2. MÜŞTERİ (Son Kullanıcı):
+   ✓ CutOptPro_v2.0_Setup.exe çalıştırsın
+   ✓ 3 dakika kurulum
+   ✓ 15 gün ücretsiz deneme (Trial)
+   ✓ İsterseniz lisans satın alır
+
+KOLAY! 🚀
+
+
+════════════════════════════════════════════════════════════════
+
+Başarılar dileriz!
+
+CutOpt Solutions
+info@cutopro.com
+Telefon: 0553 587 54 96
+
+════════════════════════════════════════════════════════════════
+
+Son güncelleme: 2026-03-31
+Kılavuz versiyonu: 2.0

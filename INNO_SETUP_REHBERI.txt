@@ -1,0 +1,459 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║     Inno Setup ile Profesyonel Kurulum Dosyası Oluşturma     ║
+║              ADIM ADIM DETAYLI REHBER                        ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+🎯 AMAÇ: CutOptPro_v2.0_Setup.exe Oluşturmak
+═══════════════════════════════════════════════════════════════
+
+Bu kurulum dosyası:
+  ✅ Profesyonel kurulum sihirbazı
+  ✅ Başlat menüsü kısayolu
+  ✅ Masaüstü kısayolu (opsiyonel)
+  ✅ Windows kayıt defterine ekleme
+  ✅ Temiz kaldırma (uninstall)
+  ✅ ~200 MB boyutunda sıkıştırılmış
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 1: INNO SETUP İNDİRME (2 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1.1. Web tarayıcınızı açın
+───────────────────────────────────────────────────────────────
+
+1.2. Şu adrese gidin:
+───────────────────────────────────────────────────────────────
+   https://jrsoftware.org/isdl.php
+
+1.3. İndirme sayfasında:
+───────────────────────────────────────────────────────────────
+   → "Inno Setup 6.x.x" bölümüne gidin
+   → "Download Inno Setup" butonuna tıklayın
+   → En güncel sürümü seçin (örn: 6.3.3)
+
+1.4. Dosyayı indirin:
+───────────────────────────────────────────────────────────────
+   → innosetup-6.x.x.exe (~5 MB)
+   → İndirilenler klasörüne kaydedilir
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 2: INNO SETUP KURULUMU (3 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2.1. İndirilen dosyayı çalıştırın:
+───────────────────────────────────────────────────────────────
+   → innosetup-6.x.x.exe'ye çift tıklayın
+
+2.2. Windows SmartScreen uyarısı gelirse:
+───────────────────────────────────────────────────────────────
+   → "Daha fazla bilgi" tıklayın
+   → "Yine de çalıştır" butonuna tıklayın
+
+2.3. Kurulum sihirbazı:
+───────────────────────────────────────────────────────────────
+
+   Ekran 1: Lisans Sözleşmesi
+   ─────────────────────────
+   → "I accept the agreement" seçin
+   → "Next" tıklayın
+
+   Ekran 2: Kurulum Konumu
+   ───────────────────────
+   → Varsayılan: C:\Program Files (x86)\Inno Setup 6
+   → Değiştirmeyin, "Next" tıklayın
+
+   Ekran 3: Başlat Menüsü Klasörü
+   ───────────────────────────────
+   → Varsayılan: Inno Setup 6
+   → "Next" tıklayın
+
+   Ekran 4: Ek Görevler
+   ────────────────────
+   ☑ Create a desktop icon (masaüstü kısayolu)
+   ☑ Associate .iss files (ISS dosyalarını otomatik aç)
+   → "Next" tıklayın
+
+   Ekran 5: Kuruluma Hazır
+   ───────────────────────
+   → "Install" butonuna tıklayın
+
+   Ekran 6: Tamamlandı
+   ───────────────────
+   → "Finish" tıklayın
+
+2.4. Kurulum tamamlandı! ✅
+───────────────────────────────────────────────────────────────
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 3: SETUP DOSYASI OLUŞTURMA (5-10 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+YÖNTEM A: OTOMATIK (Komut Satırı) - ÖNERİLİR
+───────────────────────────────────────────────────────────────
+
+3.1. Proje klasörünüzü açın:
+   C:\Users\Zekeriya KARACA\Desktop\PROJLER\kesim_qt_build\
+
+3.2. Adres çubuğuna "cmd" yazıp Enter basın
+
+3.3. Komut penceresinde şunu yazın:
+
+   "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup_script.iss
+
+3.4. Enter basın ve bekleyin (5-10 dakika)
+
+3.5. Çıktı:
+   ─────────
+   Inno Setup Compiler çalışacak ve şunu yazdıracak:
+
+   Compiling setup_script.iss
+   Preprocessing...
+   Parsing...
+   Compiling [Setup] section...
+   Compiling [Files] section...
+   Compressing files... (Bu kısım uzun sürer)
+   Creating installer...
+
+   Successful compile (2 sec)
+   Resulting Setup program:
+   C:\...\installer_output\CutOptPro_v2.0_Setup.exe
+
+3.6. Tamamlandı! ✅
+   ─────────────
+   installer_output klasörüne bakın:
+   → CutOptPro_v2.0_Setup.exe (~200 MB)
+
+
+YÖNTEM B: MANUEL (Grafiksel Arayüz) - GÖRSEL
+───────────────────────────────────────────────────────────────
+
+3.1. setup_script.iss dosyasını bulun:
+   C:\Users\Zekeriya KARACA\Desktop\PROJLER\kesim_qt_build\setup_script.iss
+
+3.2. setup_script.iss'e sağ tıklayın
+
+3.3. Menüden seçin:
+   → "Compile" (veya "Derle")
+
+   VEYA
+
+   → "Open with Inno Setup" (aç)
+   → Inno Setup açıldığında:
+     • Menüden Build → Compile
+     • VEYA Ctrl+F9 tuşlarına basın
+
+3.4. Derleme penceresi açılır:
+   ──────────────────────────
+
+   [Progress Bar]
+   Compiling...
+   Processing [Setup] section
+   Processing [Files] section
+   Compressing files... (uzun sürer)
+
+   % gösterecek ve log mesajları gösterecek
+
+3.5. Tamamlandığında:
+   ──────────────────
+   ✅ "Compile completed successfully"
+
+   Mesaj kutusu çıkar:
+   "Compile complete.
+    Do you want to view the resulting Setup?"
+
+   → "Yes" derseniz setup dosyasını görürsünüz
+   → "No" derseniz sadece kapatır
+
+3.6. Çıktı dosyası:
+   ──────────────
+   installer_output\CutOptPro_v2.0_Setup.exe
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 4: SETUP DOSYASINI TEST ETME (5 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4.1. Setup dosyasını bulun:
+───────────────────────────────────────────────────────────────
+   installer_output\CutOptPro_v2.0_Setup.exe
+
+4.2. Çift tıklayın (test kurulumu)
+
+4.3. Kurulum Sihirbazı:
+───────────────────────────────────────────────────────────────
+
+   Ekran 1: Hoş Geldiniz
+   ─────────────────────
+   "CutOpt Pro v2.0 kurulumuna hoş geldiniz..."
+   → "Next" tıklayın
+
+   Ekran 2: Lisans Sözleşmesi
+   ──────────────────────────
+   LICENSE.txt içeriği gösterilir
+   → "I accept" işaretleyin
+   → "Next" tıklayın
+
+   Ekran 3: Kurulum Konumu
+   ───────────────────────
+   Varsayılan: C:\Program Files\CutOpt Pro
+   → Değiştirmek isterseniz "Browse" tıklayın
+   → "Next" tıklayın
+
+   Ekran 4: Başlat Menüsü
+   ──────────────────────
+   Kısayol klasörü: CutOpt Pro
+   → "Next" tıklayın
+
+   Ekran 5: Ek Görevler
+   ────────────────────
+   ☐ Create a desktop icon (masaüstü kısayolu)
+   → İsterseniz işaretleyin
+   → "Next" tıklayın
+
+   Ekran 6: Kuruluma Hazır
+   ───────────────────────
+   Özet bilgiler gösterilir
+   → "Install" butonuna tıklayın
+
+   [Kurulum İlerlemesi]
+   ────────────────────
+   Dosyalar kopyalanıyor...
+   [Progress bar gösterilir]
+   ~1-2 dakika sürer
+
+   Ekran 7: Tamamlandı
+   ───────────────────
+   ☑ Launch CutOpt Pro (programı çalıştır)
+   → "Finish" tıklayın
+
+4.4. Program otomatik açılır:
+───────────────────────────────────────────────────────────────
+   → Lisans ekranı gelir
+   → 15 gün Trial otomatik başlar
+   → Çalışıyorsa TEST BAŞARILI! ✅
+
+4.5. Test sonrası kaldırma (opsiyonel):
+───────────────────────────────────────────────────────────────
+   Windows Ayarlar → Uygulamalar → CutOpt Pro → Kaldır
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 5: RELEASE KLASÖRÜNE TAŞIMA (1 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5.1. Setup dosyasını kopyalayın:
+───────────────────────────────────────────────────────────────
+   Kaynak: installer_output\CutOptPro_v2.0_Setup.exe
+   Hedef:  RELEASE\CutOptPro_v2.0_Setup.exe
+
+5.2. Manuel kopyalama:
+───────────────────────────────────────────────────────────────
+   → installer_output klasörünü açın
+   → CutOptPro_v2.0_Setup.exe'yi seçin
+   → Ctrl+C (kopyala)
+   → RELEASE klasörünü açın
+   → Ctrl+V (yapıştır)
+
+VEYA komut satırı:
+───────────────────────────────────────────────────────────────
+   copy installer_output\CutOptPro_v2.0_Setup.exe RELEASE\
+
+5.3. RELEASE klasörünü kontrol edin:
+───────────────────────────────────────────────────────────────
+   RELEASE/
+   ├── CutOptPro_v2.0_Setup.exe     ✅ HAZIR! (~200 MB)
+   ├── dist/                         ✅ (portable)
+   ├── 1_ONCELIKLE_OKU.txt          ✅
+   ├── README.txt                    ✅
+   └── Diğer belgeler...             ✅
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ADIM 6: MÜŞTERİYE GÖNDERME (5 DAKİKA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6.1. SEÇENEK A: Sadece Setup Dosyası (Basit)
+───────────────────────────────────────────────────────────────
+   → CutOptPro_v2.0_Setup.exe'yi gönderin
+   → 1_ONCELIKLE_OKU.txt'yi ekleyin
+   → Müşteri çalıştırsın!
+
+6.2. SEÇENEK B: Tam Paket (Profesyonel)
+───────────────────────────────────────────────────────────────
+   → RELEASE klasörünü ZIP'leyin
+   → Google Drive / Dropbox'a yükleyin
+   → Link'i gönderin
+
+6.3. E-posta şablonu:
+───────────────────────────────────────────────────────────────
+
+   Konu: CutOpt Pro v2.0 - Kurulum Dosyası
+
+   Sayın [Müşteri],
+
+   CutOpt Pro v2.0 kurulum dosyanız hazır!
+
+   KURULUM (3 DAKİKA):
+   1. CutOptPro_v2.0_Setup.exe'yi indirin
+   2. Çift tıklayın
+   3. Kurulum sihirbazını takip edin
+   4. "Çalıştır" butonuna tıklayın
+   5. HAZIR! 🎉
+
+   ÖZELLİKLER:
+   ✓ Profesyonel kurulum
+   ✓ Başlat menüsü kısayolu
+   ✓ Masaüstü kısayolu (opsiyonel)
+   ✓ 15 gün ücretsiz Trial
+   ✓ Python GEREKTIRMEZ
+
+   YARDIM:
+   → 1_ONCELIKLE_OKU.txt'ye bakın
+
+   İyi çalışmalar!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SORUN GİDERME
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM 1: "dist klasörü bulunamadı"
+───────────────────────────────────────────────────────────────
+NEDEN:  PyInstaller build yapılmamış
+
+ÇÖZÜM:
+   1. Önce build yapın:
+      python -m PyInstaller --clean CutOptPro.spec
+
+   2. dist\CutOptPro klasörü oluşsun
+
+   3. Sonra Inno Setup çalıştırın
+
+
+PROBLEM 2: "ISCC.exe bulunamadı"
+───────────────────────────────────────────────────────────────
+NEDEN:  Inno Setup kurulmamış veya farklı konumda
+
+ÇÖZÜM:
+   1. Inno Setup'ı tekrar kurun
+
+   2. VEYA kurulum yolunu bulun:
+      C:\Program Files (x86)\Inno Setup 6\ISCC.exe
+
+   3. Komutu yol ile çalıştırın:
+      "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup_script.iss
+
+
+PROBLEM 3: "Derleme hatası" (Compile error)
+───────────────────────────────────────────────────────────────
+NEDEN:  setup_script.iss içinde yol hataları
+
+ÇÖZÜM:
+   1. Hata mesajını okuyun (hangi satır?)
+
+   2. setup_script.iss'i açın
+
+   3. Source: satırlarındaki yolları kontrol edin:
+      Source: "dist\CutOptPro\*"
+
+   4. Yolların doğru olduğundan emin olun
+
+
+PROBLEM 4: "Sıkıştırma çok uzun sürüyor"
+───────────────────────────────────────────────────────────────
+NEDEN:  Normal, dosyalar büyük
+
+ÇÖZÜM:
+   → Sabır! İlk sıkıştırma 5-10 dakika sürebilir
+   → Bilgisayarda başka ağır program kapatın
+   → Antivirüs geçici kapatın
+
+
+PROBLEM 5: "Setup çalışmıyor / açılmıyor"
+───────────────────────────────────────────────────────────────
+NEDEN:  Antivirüs engelliyor
+
+ÇÖZÜM:
+   1. Windows Defender'ı kontrol edin
+
+   2. Setup'ı beyaz listeye ekleyin
+
+   3. VEYA setup'a sağ tık → Yönetici olarak çalıştır
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ HIZLI KOMUTLAR ÖZETİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. PyInstaller build (önce):
+   python -m PyInstaller --clean CutOptPro.spec
+
+2. Inno Setup compile:
+   "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup_script.iss
+
+3. RELEASE'e kopyala:
+   copy installer_output\CutOptPro_v2.0_Setup.exe RELEASE\
+
+4. Test et:
+   RELEASE\CutOptPro_v2.0_Setup.exe
+
+
+VEYA tek komutla hepsi:
+   SEN_BU_DOSYAYI_CALISTIR.bat
+   (Otomatik olarak her şeyi yapar!)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ DOSYA BOYUTLARI
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+dist\CutOptPro klasörü       ~480 MB (sıkıştırılmamış)
+CutOptPro_v2.0_Setup.exe     ~200 MB (sıkıştırılmış)
+RELEASE.zip (tümü)           ~210 MB
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ KONTROL LİSTESİ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+KURULUM ÖNCESİ:
+  □ Inno Setup 6 kurulu
+  □ dist\CutOptPro klasörü mevcut
+  □ setup_script.iss dosyası mevcut
+
+KURULUM SONRASI:
+  □ installer_output klasörü oluştu
+  □ CutOptPro_v2.0_Setup.exe var (~200 MB)
+  □ Setup test edildi
+  □ RELEASE klasörüne kopyalandı
+
+GÖNDERME ÖNCESİ:
+  □ Setup çalışıyor
+  □ Program açılıyor
+  □ Lisans ekranı geliyor
+  □ Antivirüs taraması yapıldı
+
+
+═══════════════════════════════════════════════════════════════
+
+          PROFESYONEL SETUP HAZIR! ✅
+
+       CutOptPro_v2.0_Setup.exe (~200 MB)
+
+     Müşteriye göndermeye hazır! 🚀
+
+═══════════════════════════════════════════════════════════════
+
+CutOpt Solutions
+www.cutoptpro.com
+
+═══════════════════════════════════════════════════════════════
+Son güncelleme: 2026-03-24
+Detaylı Inno Setup Rehberi v1.0
+═══════════════════════════════════════════════════════════════

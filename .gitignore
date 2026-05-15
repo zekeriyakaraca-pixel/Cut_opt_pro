@@ -1,0 +1,76 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+.eggs/
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Build / distribution
+dist/
+build/
+RELEASE/
+installer_output/
+nul_/
+output/
+
+# Sensitive / secrets
+keys/private_key.pem
+credentials.json
+*.token
+
+# License files (test/dev)
+COP-*.lic
+DEV-*.lic
+*.lic
+
+# User data & project files
+projeler/
+logs/
+tmp/
+*.log
+*.recovery
+.kesim_recovery.json
+
+# Backup & migrated files
+*.bak
+*.bak2
+*.migrated_backup
+stok.xlsx.migrated_backup
+stok_data.json.migrated_backup
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Temp / workflow files
+workflow_raw.json
+workflow_raw_pretty.json
+CutOptPro_AI_Director_Chat.json
+CutOptPro_Video_Workflow.json
+CutOptPro_Video_Workflow_NoSocial.json
+
+# Audio/video production assets
+Tanitim_Sesleri/
+
+# Build logs
+build_process.log

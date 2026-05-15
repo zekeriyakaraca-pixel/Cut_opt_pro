@@ -1,0 +1,6356 @@
+{
+  "profiller": [
+    {
+      "kod": "IPE80",
+      "tanim": "IPE 80",
+      "kg_m": 6.0,
+      "tip": "IPE",
+      "h": 80.0,
+      "b": 46.0,
+      "tw": 3.8,
+      "tf": 5.2
+    },
+    {
+      "kod": "IPE100",
+      "tanim": "IPE 100",
+      "kg_m": 8.1,
+      "tip": "IPE",
+      "h": 100.0,
+      "b": 55.0,
+      "tw": 4.1,
+      "tf": 5.7
+    },
+    {
+      "kod": "IPE120",
+      "tanim": "IPE 120",
+      "kg_m": 10.4,
+      "tip": "IPE",
+      "h": 120.0,
+      "b": 64.0,
+      "tw": 4.4,
+      "tf": 6.3
+    },
+    {
+      "kod": "IPE140",
+      "tanim": "IPE 140",
+      "kg_m": 12.9,
+      "tip": "IPE",
+      "h": 140.0,
+      "b": 73.0,
+      "tw": 4.7,
+      "tf": 6.9
+    },
+    {
+      "kod": "IPE160",
+      "tanim": "IPE 160",
+      "kg_m": 15.8,
+      "tip": "IPE",
+      "h": 160.0,
+      "b": 82.0,
+      "tw": 5.0,
+      "tf": 7.4
+    },
+    {
+      "kod": "IPE180",
+      "tanim": "IPE 180",
+      "kg_m": 18.8,
+      "tip": "IPE",
+      "h": 180.0,
+      "b": 91.0,
+      "tw": 5.3,
+      "tf": 8.0
+    },
+    {
+      "kod": "IPE200",
+      "tanim": "IPE 200",
+      "kg_m": 22.4,
+      "tip": "IPE",
+      "h": 200.0,
+      "b": 100.0,
+      "tw": 5.6,
+      "tf": 8.5
+    },
+    {
+      "kod": "IPE220",
+      "tanim": "IPE 220",
+      "kg_m": 26.2,
+      "tip": "IPE",
+      "h": 220.0,
+      "b": 110.0,
+      "tw": 5.9,
+      "tf": 9.2
+    },
+    {
+      "kod": "IPE240",
+      "tanim": "IPE 240",
+      "kg_m": 30.7,
+      "tip": "IPE",
+      "h": 240.0,
+      "b": 120.0,
+      "tw": 6.2,
+      "tf": 9.8
+    },
+    {
+      "kod": "IPE270",
+      "tanim": "IPE 270",
+      "kg_m": 36.1,
+      "tip": "IPE",
+      "h": 270.0,
+      "b": 135.0,
+      "tw": 6.6,
+      "tf": 10.2
+    },
+    {
+      "kod": "IPE300",
+      "tanim": "IPE 300",
+      "kg_m": 42.2,
+      "tip": "IPE",
+      "h": 300.0,
+      "b": 150.0,
+      "tw": 7.1,
+      "tf": 10.7
+    },
+    {
+      "kod": "IPE330",
+      "tanim": "IPE 330",
+      "kg_m": 49.1,
+      "tip": "IPE",
+      "h": 330.0,
+      "b": 160.0,
+      "tw": 7.5,
+      "tf": 11.5
+    },
+    {
+      "kod": "IPE360",
+      "tanim": "IPE 360",
+      "kg_m": 57.1,
+      "tip": "IPE",
+      "h": 360.0,
+      "b": 170.0,
+      "tw": 8.0,
+      "tf": 12.7
+    },
+    {
+      "kod": "IPE400",
+      "tanim": "IPE 400",
+      "kg_m": 66.3,
+      "tip": "IPE",
+      "h": 400.0,
+      "b": 180.0,
+      "tw": 8.6,
+      "tf": 13.5
+    },
+    {
+      "kod": "IPE450",
+      "tanim": "IPE 450",
+      "kg_m": 77.6,
+      "tip": "IPE",
+      "h": 450.0,
+      "b": 190.0,
+      "tw": 9.4,
+      "tf": 14.6
+    },
+    {
+      "kod": "IPE500",
+      "tanim": "IPE 500",
+      "kg_m": 90.7,
+      "tip": "IPE",
+      "h": 500.0,
+      "b": 200.0,
+      "tw": 10.2,
+      "tf": 16.0
+    },
+    {
+      "kod": "IPE550",
+      "tanim": "IPE 550",
+      "kg_m": 106.0,
+      "tip": "IPE",
+      "h": 550.0,
+      "b": 210.0,
+      "tw": 11.1,
+      "tf": 17.2
+    },
+    {
+      "kod": "IPE600",
+      "tanim": "IPE 600",
+      "kg_m": 122.0,
+      "tip": "IPE",
+      "h": 600.0,
+      "b": 220.0,
+      "tw": 12.0,
+      "tf": 19.0
+    },
+    {
+      "kod": "IPE650",
+      "tanim": "IPE 650",
+      "kg_m": 145.0,
+      "tip": "IPE"
+    },
+    {
+      "kod": "IPE750x137",
+      "tanim": "IPE 750x137",
+      "kg_m": 137.0,
+      "tip": "IPE"
+    },
+    {
+      "kod": "IPE750x147",
+      "tanim": "IPE 750x147",
+      "kg_m": 147.0,
+      "tip": "IPE"
+    },
+    {
+      "kod": "IPE750x173",
+      "tanim": "IPE 750x173",
+      "kg_m": 173.0,
+      "tip": "IPE"
+    },
+    {
+      "kod": "IPE750x196",
+      "tanim": "IPE 750x196",
+      "kg_m": 196.0,
+      "tip": "IPE"
+    },
+    {
+      "kod": "IPEA100",
+      "tanim": "IPEA 100",
+      "kg_m": 7.0,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA120",
+      "tanim": "IPEA 120",
+      "kg_m": 9.0,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA140",
+      "tanim": "IPEA 140",
+      "kg_m": 11.0,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA160",
+      "tanim": "IPEA 160",
+      "kg_m": 13.6,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA180",
+      "tanim": "IPEA 180",
+      "kg_m": 16.2,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA200",
+      "tanim": "IPEA 200",
+      "kg_m": 18.9,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA220",
+      "tanim": "IPEA 220",
+      "kg_m": 22.3,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA240",
+      "tanim": "IPEA 240",
+      "kg_m": 26.2,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA270",
+      "tanim": "IPEA 270",
+      "kg_m": 30.7,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA300",
+      "tanim": "IPEA 300",
+      "kg_m": 36.1,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA330",
+      "tanim": "IPEA 330",
+      "kg_m": 41.6,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA360",
+      "tanim": "IPEA 360",
+      "kg_m": 50.2,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA400",
+      "tanim": "IPEA 400",
+      "kg_m": 57.4,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA450",
+      "tanim": "IPEA 450",
+      "kg_m": 67.2,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "IPEA500",
+      "tanim": "IPEA 500",
+      "kg_m": 78.6,
+      "tip": "IPEA"
+    },
+    {
+      "kod": "HEA100",
+      "tanim": "HEA 100",
+      "kg_m": 16.7,
+      "tip": "HEA",
+      "h": 96.0,
+      "b": 100.0,
+      "tw": 5.0,
+      "tf": 8.0
+    },
+    {
+      "kod": "HEA120",
+      "tanim": "HEA 120",
+      "kg_m": 19.9,
+      "tip": "HEA",
+      "h": 114.0,
+      "b": 120.0,
+      "tw": 5.0,
+      "tf": 8.0
+    },
+    {
+      "kod": "HEA140",
+      "tanim": "HEA 140",
+      "kg_m": 24.7,
+      "tip": "HEA",
+      "h": 133.0,
+      "b": 140.0,
+      "tw": 5.5,
+      "tf": 8.5
+    },
+    {
+      "kod": "HEA160",
+      "tanim": "HEA 160",
+      "kg_m": 30.4,
+      "tip": "HEA",
+      "h": 152.0,
+      "b": 160.0,
+      "tw": 6.0,
+      "tf": 9.0
+    },
+    {
+      "kod": "HEA180",
+      "tanim": "HEA 180",
+      "kg_m": 35.5,
+      "tip": "HEA",
+      "h": 171.0,
+      "b": 180.0,
+      "tw": 6.0,
+      "tf": 9.5
+    },
+    {
+      "kod": "HEA200",
+      "tanim": "HEA 200",
+      "kg_m": 42.3,
+      "tip": "HEA",
+      "h": 190.0,
+      "b": 200.0,
+      "tw": 6.5,
+      "tf": 10.0
+    },
+    {
+      "kod": "HEA220",
+      "tanim": "HEA 220",
+      "kg_m": 50.5,
+      "tip": "HEA",
+      "h": 210.0,
+      "b": 220.0,
+      "tw": 7.0,
+      "tf": 11.0
+    },
+    {
+      "kod": "HEA240",
+      "tanim": "HEA 240",
+      "kg_m": 60.3,
+      "tip": "HEA",
+      "h": 230.0,
+      "b": 240.0,
+      "tw": 7.5,
+      "tf": 12.0
+    },
+    {
+      "kod": "HEA260",
+      "tanim": "HEA 260",
+      "kg_m": 68.2,
+      "tip": "HEA",
+      "h": 250.0,
+      "b": 260.0,
+      "tw": 7.5,
+      "tf": 12.5
+    },
+    {
+      "kod": "HEA280",
+      "tanim": "HEA 280",
+      "kg_m": 76.4,
+      "tip": "HEA",
+      "h": 270.0,
+      "b": 280.0,
+      "tw": 8.0,
+      "tf": 13.0
+    },
+    {
+      "kod": "HEA300",
+      "tanim": "HEA 300",
+      "kg_m": 88.3,
+      "tip": "HEA",
+      "h": 290.0,
+      "b": 300.0,
+      "tw": 8.5,
+      "tf": 14.0
+    },
+    {
+      "kod": "HEA320",
+      "tanim": "HEA 320",
+      "kg_m": 97.6,
+      "tip": "HEA",
+      "h": 310.0,
+      "b": 300.0,
+      "tw": 9.0,
+      "tf": 15.5
+    },
+    {
+      "kod": "HEA340",
+      "tanim": "HEA 340",
+      "kg_m": 105.0,
+      "tip": "HEA",
+      "h": 330.0,
+      "b": 300.0,
+      "tw": 9.5,
+      "tf": 16.5
+    },
+    {
+      "kod": "HEA360",
+      "tanim": "HEA 360",
+      "kg_m": 112.0,
+      "tip": "HEA",
+      "h": 350.0,
+      "b": 300.0,
+      "tw": 10.0,
+      "tf": 17.5
+    },
+    {
+      "kod": "HEA400",
+      "tanim": "HEA 400",
+      "kg_m": 125.0,
+      "tip": "HEA",
+      "h": 390.0,
+      "b": 300.0,
+      "tw": 11.0,
+      "tf": 19.0
+    },
+    {
+      "kod": "HEA450",
+      "tanim": "HEA 450",
+      "kg_m": 140.0,
+      "tip": "HEA",
+      "h": 440.0,
+      "b": 300.0,
+      "tw": 11.5,
+      "tf": 21.0
+    },
+    {
+      "kod": "HEA500",
+      "tanim": "HEA 500",
+      "kg_m": 155.0,
+      "tip": "HEA",
+      "h": 490.0,
+      "b": 300.0,
+      "tw": 12.0,
+      "tf": 23.0
+    },
+    {
+      "kod": "HEA550",
+      "tanim": "HEA 550",
+      "kg_m": 166.0,
+      "tip": "HEA",
+      "h": 540.0,
+      "b": 300.0,
+      "tw": 12.5,
+      "tf": 24.0
+    },
+    {
+      "kod": "HEA600",
+      "tanim": "HEA 600",
+      "kg_m": 178.0,
+      "tip": "HEA",
+      "h": 590.0,
+      "b": 300.0,
+      "tw": 13.0,
+      "tf": 25.0
+    },
+    {
+      "kod": "HEA650",
+      "tanim": "HEA 650",
+      "kg_m": 190.0,
+      "tip": "HEA",
+      "h": 640.0,
+      "b": 300.0,
+      "tw": 13.5,
+      "tf": 26.0
+    },
+    {
+      "kod": "HEA700",
+      "tanim": "HEA 700",
+      "kg_m": 204.0,
+      "tip": "HEA",
+      "h": 690.0,
+      "b": 300.0,
+      "tw": 14.5,
+      "tf": 27.0
+    },
+    {
+      "kod": "HEA800",
+      "tanim": "HEA 800",
+      "kg_m": 224.0,
+      "tip": "HEA",
+      "h": 790.0,
+      "b": 300.0,
+      "tw": 15.0,
+      "tf": 28.0
+    },
+    {
+      "kod": "HEA900",
+      "tanim": "HEA 900",
+      "kg_m": 252.0,
+      "tip": "HEA",
+      "h": 890.0,
+      "b": 300.0,
+      "tw": 16.0,
+      "tf": 30.0
+    },
+    {
+      "kod": "HEA1000",
+      "tanim": "HEA 1000",
+      "kg_m": 272.0,
+      "tip": "HEA",
+      "h": 990.0,
+      "b": 300.0,
+      "tw": 16.5,
+      "tf": 31.0
+    },
+    {
+      "kod": "HEB100",
+      "tanim": "HEB 100",
+      "kg_m": 20.4,
+      "tip": "HEB",
+      "h": 100.0,
+      "b": 100.0,
+      "tw": 6.0,
+      "tf": 10.0
+    },
+    {
+      "kod": "HEB120",
+      "tanim": "HEB 120",
+      "kg_m": 26.7,
+      "tip": "HEB",
+      "h": 120.0,
+      "b": 120.0,
+      "tw": 6.5,
+      "tf": 11.0
+    },
+    {
+      "kod": "HEB140",
+      "tanim": "HEB 140",
+      "kg_m": 33.7,
+      "tip": "HEB",
+      "h": 140.0,
+      "b": 140.0,
+      "tw": 7.0,
+      "tf": 12.0
+    },
+    {
+      "kod": "HEB160",
+      "tanim": "HEB 160",
+      "kg_m": 42.6,
+      "tip": "HEB",
+      "h": 160.0,
+      "b": 160.0,
+      "tw": 8.0,
+      "tf": 13.0
+    },
+    {
+      "kod": "HEB180",
+      "tanim": "HEB 180",
+      "kg_m": 51.2,
+      "tip": "HEB",
+      "h": 180.0,
+      "b": 180.0,
+      "tw": 8.5,
+      "tf": 14.0
+    },
+    {
+      "kod": "HEB200",
+      "tanim": "HEB 200",
+      "kg_m": 61.3,
+      "tip": "HEB",
+      "h": 200.0,
+      "b": 200.0,
+      "tw": 9.0,
+      "tf": 15.0
+    },
+    {
+      "kod": "HEB220",
+      "tanim": "HEB 220",
+      "kg_m": 71.5,
+      "tip": "HEB",
+      "h": 220.0,
+      "b": 220.0,
+      "tw": 9.5,
+      "tf": 16.0
+    },
+    {
+      "kod": "HEB240",
+      "tanim": "HEB 240",
+      "kg_m": 83.2,
+      "tip": "HEB",
+      "h": 240.0,
+      "b": 240.0,
+      "tw": 10.0,
+      "tf": 17.0
+    },
+    {
+      "kod": "HEB260",
+      "tanim": "HEB 260",
+      "kg_m": 93.0,
+      "tip": "HEB",
+      "h": 260.0,
+      "b": 260.0,
+      "tw": 10.0,
+      "tf": 17.5
+    },
+    {
+      "kod": "HEB280",
+      "tanim": "HEB 280",
+      "kg_m": 103.0,
+      "tip": "HEB",
+      "h": 280.0,
+      "b": 280.0,
+      "tw": 10.5,
+      "tf": 18.0
+    },
+    {
+      "kod": "HEB300",
+      "tanim": "HEB 300",
+      "kg_m": 117.0,
+      "tip": "HEB",
+      "h": 300.0,
+      "b": 300.0,
+      "tw": 11.0,
+      "tf": 19.0
+    },
+    {
+      "kod": "HEB320",
+      "tanim": "HEB 320",
+      "kg_m": 127.0,
+      "tip": "HEB",
+      "h": 320.0,
+      "b": 300.0,
+      "tw": 11.5,
+      "tf": 20.5
+    },
+    {
+      "kod": "HEB340",
+      "tanim": "HEB 340",
+      "kg_m": 134.0,
+      "tip": "HEB",
+      "h": 340.0,
+      "b": 300.0,
+      "tw": 12.0,
+      "tf": 21.5
+    },
+    {
+      "kod": "HEB360",
+      "tanim": "HEB 360",
+      "kg_m": 142.0,
+      "tip": "HEB",
+      "h": 360.0,
+      "b": 300.0,
+      "tw": 12.5,
+      "tf": 22.5
+    },
+    {
+      "kod": "HEB400",
+      "tanim": "HEB 400",
+      "kg_m": 155.0,
+      "tip": "HEB",
+      "h": 400.0,
+      "b": 300.0,
+      "tw": 13.5,
+      "tf": 24.0
+    },
+    {
+      "kod": "HEB450",
+      "tanim": "HEB 450",
+      "kg_m": 171.0,
+      "tip": "HEB",
+      "h": 450.0,
+      "b": 300.0,
+      "tw": 14.0,
+      "tf": 26.0
+    },
+    {
+      "kod": "HEB500",
+      "tanim": "HEB 500",
+      "kg_m": 187.0,
+      "tip": "HEB",
+      "h": 500.0,
+      "b": 300.0,
+      "tw": 14.5,
+      "tf": 28.0
+    },
+    {
+      "kod": "HEB550",
+      "tanim": "HEB 550",
+      "kg_m": 199.0,
+      "tip": "HEB",
+      "h": 550.0,
+      "b": 300.0,
+      "tw": 15.0,
+      "tf": 29.0
+    },
+    {
+      "kod": "HEB600",
+      "tanim": "HEB 600",
+      "kg_m": 212.0,
+      "tip": "HEB",
+      "h": 600.0,
+      "b": 300.0,
+      "tw": 15.5,
+      "tf": 30.0
+    },
+    {
+      "kod": "HEB650",
+      "tanim": "HEB 650",
+      "kg_m": 225.0,
+      "tip": "HEB",
+      "h": 650.0,
+      "b": 300.0,
+      "tw": 16.0,
+      "tf": 31.0
+    },
+    {
+      "kod": "HEB700",
+      "tanim": "HEB 700",
+      "kg_m": 241.0,
+      "tip": "HEB",
+      "h": 700.0,
+      "b": 300.0,
+      "tw": 17.0,
+      "tf": 32.0
+    },
+    {
+      "kod": "HEB800",
+      "tanim": "HEB 800",
+      "kg_m": 262.0,
+      "tip": "HEB",
+      "h": 800.0,
+      "b": 300.0,
+      "tw": 17.5,
+      "tf": 33.0
+    },
+    {
+      "kod": "HEB900",
+      "tanim": "HEB 900",
+      "kg_m": 291.0,
+      "tip": "HEB",
+      "h": 900.0,
+      "b": 300.0,
+      "tw": 18.5,
+      "tf": 35.0
+    },
+    {
+      "kod": "HEB1000",
+      "tanim": "HEB 1000",
+      "kg_m": 314.0,
+      "tip": "HEB",
+      "h": 1000.0,
+      "b": 300.0,
+      "tw": 19.0,
+      "tf": 36.0
+    },
+    {
+      "kod": "HEM100",
+      "tanim": "HEM 100",
+      "kg_m": 41.8,
+      "tip": "HEM",
+      "h": 120.0,
+      "b": 106.0,
+      "tw": 12.0,
+      "tf": 20.0
+    },
+    {
+      "kod": "HEM120",
+      "tanim": "HEM 120",
+      "kg_m": 52.1,
+      "tip": "HEM",
+      "h": 140.0,
+      "b": 126.0,
+      "tw": 12.5,
+      "tf": 21.0
+    },
+    {
+      "kod": "HEM140",
+      "tanim": "HEM 140",
+      "kg_m": 63.2,
+      "tip": "HEM",
+      "h": 160.0,
+      "b": 146.0,
+      "tw": 13.0,
+      "tf": 22.0
+    },
+    {
+      "kod": "HEM160",
+      "tanim": "HEM 160",
+      "kg_m": 76.2,
+      "tip": "HEM",
+      "h": 180.0,
+      "b": 166.0,
+      "tw": 14.0,
+      "tf": 23.0
+    },
+    {
+      "kod": "HEM180",
+      "tanim": "HEM 180",
+      "kg_m": 88.9,
+      "tip": "HEM",
+      "h": 200.0,
+      "b": 186.0,
+      "tw": 14.5,
+      "tf": 24.0
+    },
+    {
+      "kod": "HEM200",
+      "tanim": "HEM 200",
+      "kg_m": 103.0,
+      "tip": "HEM",
+      "h": 220.0,
+      "b": 206.0,
+      "tw": 15.0,
+      "tf": 25.0
+    },
+    {
+      "kod": "HEM220",
+      "tanim": "HEM 220",
+      "kg_m": 117.0,
+      "tip": "HEM",
+      "h": 240.0,
+      "b": 226.0,
+      "tw": 15.5,
+      "tf": 26.0
+    },
+    {
+      "kod": "HEM240",
+      "tanim": "HEM 240",
+      "kg_m": 157.0,
+      "tip": "HEM",
+      "h": 270.0,
+      "b": 248.0,
+      "tw": 18.0,
+      "tf": 32.0
+    },
+    {
+      "kod": "HEM260",
+      "tanim": "HEM 260",
+      "kg_m": 172.0,
+      "tip": "HEM",
+      "h": 290.0,
+      "b": 268.0,
+      "tw": 18.0,
+      "tf": 32.5
+    },
+    {
+      "kod": "HEM280",
+      "tanim": "HEM 280",
+      "kg_m": 189.0,
+      "tip": "HEM",
+      "h": 310.0,
+      "b": 288.0,
+      "tw": 18.5,
+      "tf": 33.0
+    },
+    {
+      "kod": "HEM300",
+      "tanim": "HEM 300",
+      "kg_m": 238.0,
+      "tip": "HEM",
+      "h": 340.0,
+      "b": 310.0,
+      "tw": 21.0,
+      "tf": 39.0
+    },
+    {
+      "kod": "HEM320",
+      "tanim": "HEM 320",
+      "kg_m": 245.0,
+      "tip": "HEM",
+      "h": 359.0,
+      "b": 309.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM340",
+      "tanim": "HEM 340",
+      "kg_m": 248.0,
+      "tip": "HEM",
+      "h": 377.0,
+      "b": 309.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM360",
+      "tanim": "HEM 360",
+      "kg_m": 250.0,
+      "tip": "HEM",
+      "h": 395.0,
+      "b": 308.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM400",
+      "tanim": "HEM 400",
+      "kg_m": 256.0,
+      "tip": "HEM",
+      "h": 432.0,
+      "b": 307.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM450",
+      "tanim": "HEM 450",
+      "kg_m": 263.0,
+      "tip": "HEM",
+      "h": 478.0,
+      "b": 307.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM500",
+      "tanim": "HEM 500",
+      "kg_m": 270.0,
+      "tip": "HEM",
+      "h": 524.0,
+      "b": 306.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM550",
+      "tanim": "HEM 550",
+      "kg_m": 278.0,
+      "tip": "HEM",
+      "h": 572.0,
+      "b": 306.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM600",
+      "tanim": "HEM 600",
+      "kg_m": 285.0,
+      "tip": "HEM",
+      "h": 620.0,
+      "b": 305.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM650",
+      "tanim": "HEM 650",
+      "kg_m": 293.0,
+      "tip": "HEM",
+      "h": 668.0,
+      "b": 305.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM700",
+      "tanim": "HEM 700",
+      "kg_m": 301.0,
+      "tip": "HEM",
+      "h": 716.0,
+      "b": 304.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM800",
+      "tanim": "HEM 800",
+      "kg_m": 317.0,
+      "tip": "HEM",
+      "h": 814.0,
+      "b": 303.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM900",
+      "tanim": "HEM 900",
+      "kg_m": 333.0,
+      "tip": "HEM",
+      "h": 910.0,
+      "b": 302.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "HEM1000",
+      "tanim": "HEM 1000",
+      "kg_m": 349.0,
+      "tip": "HEM",
+      "h": 1008.0,
+      "b": 302.0,
+      "tw": 21.0,
+      "tf": 40.0
+    },
+    {
+      "kod": "INP80",
+      "tanim": "INP 80",
+      "kg_m": 5.94,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP100",
+      "tanim": "INP 100",
+      "kg_m": 8.34,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP120",
+      "tanim": "INP 120",
+      "kg_m": 11.1,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP140",
+      "tanim": "INP 140",
+      "kg_m": 14.3,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP160",
+      "tanim": "INP 160",
+      "kg_m": 17.9,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP180",
+      "tanim": "INP 180",
+      "kg_m": 21.9,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP200",
+      "tanim": "INP 200",
+      "kg_m": 26.2,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP220",
+      "tanim": "INP 220",
+      "kg_m": 31.1,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP240",
+      "tanim": "INP 240",
+      "kg_m": 36.2,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP260",
+      "tanim": "INP 260",
+      "kg_m": 41.9,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP280",
+      "tanim": "INP 280",
+      "kg_m": 47.9,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP300",
+      "tanim": "INP 300",
+      "kg_m": 54.2,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP320",
+      "tanim": "INP 320",
+      "kg_m": 61.0,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP360",
+      "tanim": "INP 360",
+      "kg_m": 76.1,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP400",
+      "tanim": "INP 400",
+      "kg_m": 92.4,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP450",
+      "tanim": "INP 450",
+      "kg_m": 115.0,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP500",
+      "tanim": "INP 500",
+      "kg_m": 141.0,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP550",
+      "tanim": "INP 550",
+      "kg_m": 166.0,
+      "tip": "INP"
+    },
+    {
+      "kod": "INP600",
+      "tanim": "INP 600",
+      "kg_m": 199.0,
+      "tip": "INP"
+    },
+    {
+      "kod": "UPN30",
+      "tanim": "UPN 30",
+      "kg_m": 1.76,
+      "tip": "UPN"
+    },
+    {
+      "kod": "UPN40",
+      "tanim": "UPN 40",
+      "kg_m": 2.87,
+      "tip": "UPN",
+      "h": 40,
+      "b": 20,
+      "tw": 5.0,
+      "tf": 5.5
+    },
+    {
+      "kod": "UPN50",
+      "tanim": "UPN 50",
+      "kg_m": 3.86,
+      "tip": "UPN",
+      "h": 50,
+      "b": 25,
+      "tw": 5.0,
+      "tf": 6.0
+    },
+    {
+      "kod": "UPN65",
+      "tanim": "UPN 65",
+      "kg_m": 5.41,
+      "tip": "UPN",
+      "h": 65,
+      "b": 42,
+      "tw": 5.5,
+      "tf": 7.5
+    },
+    {
+      "kod": "UPN80",
+      "tanim": "UPN 80",
+      "kg_m": 8.64,
+      "tip": "UPN",
+      "h": 80,
+      "b": 45,
+      "tw": 6.0,
+      "tf": 8.0
+    },
+    {
+      "kod": "UPN100",
+      "tanim": "UPN 100",
+      "kg_m": 11.0,
+      "tip": "UPN",
+      "h": 100,
+      "b": 50,
+      "tw": 6.0,
+      "tf": 8.5
+    },
+    {
+      "kod": "UPN120",
+      "tanim": "UPN 120",
+      "kg_m": 13.4,
+      "tip": "UPN",
+      "h": 120,
+      "b": 55,
+      "tw": 7.0,
+      "tf": 9.0
+    },
+    {
+      "kod": "UPN140",
+      "tanim": "UPN 140",
+      "kg_m": 16.0,
+      "tip": "UPN",
+      "h": 140,
+      "b": 60,
+      "tw": 7.0,
+      "tf": 10.0
+    },
+    {
+      "kod": "UPN160",
+      "tanim": "UPN 160",
+      "kg_m": 18.8,
+      "tip": "UPN",
+      "h": 160,
+      "b": 65,
+      "tw": 7.5,
+      "tf": 10.5
+    },
+    {
+      "kod": "UPN180",
+      "tanim": "UPN 180",
+      "kg_m": 22.0,
+      "tip": "UPN",
+      "h": 180,
+      "b": 70,
+      "tw": 8.0,
+      "tf": 11.0
+    },
+    {
+      "kod": "UPN200",
+      "tanim": "UPN 200",
+      "kg_m": 25.3,
+      "tip": "UPN",
+      "h": 200,
+      "b": 75,
+      "tw": 8.5,
+      "tf": 11.5
+    },
+    {
+      "kod": "UPN220",
+      "tanim": "UPN 220",
+      "kg_m": 29.4,
+      "tip": "UPN",
+      "h": 220,
+      "b": 80,
+      "tw": 9.0,
+      "tf": 12.5
+    },
+    {
+      "kod": "UPN240",
+      "tanim": "UPN 240",
+      "kg_m": 33.2,
+      "tip": "UPN",
+      "h": 240,
+      "b": 85,
+      "tw": 9.5,
+      "tf": 13.0
+    },
+    {
+      "kod": "UPN260",
+      "tanim": "UPN 260",
+      "kg_m": 37.9,
+      "tip": "UPN",
+      "h": 260,
+      "b": 90,
+      "tw": 10.0,
+      "tf": 14.0
+    },
+    {
+      "kod": "UPN280",
+      "tanim": "UPN 280",
+      "kg_m": 41.8,
+      "tip": "UPN",
+      "h": 280,
+      "b": 95,
+      "tw": 10.0,
+      "tf": 15.0
+    },
+    {
+      "kod": "UPN300",
+      "tanim": "UPN 300",
+      "kg_m": 46.2,
+      "tip": "UPN",
+      "h": 300,
+      "b": 100,
+      "tw": 10.0,
+      "tf": 16.0
+    },
+    {
+      "kod": "UPN320",
+      "tanim": "UPN 320",
+      "kg_m": 59.5,
+      "tip": "UPN",
+      "h": 320,
+      "b": 100,
+      "tw": 14.0,
+      "tf": 17.5
+    },
+    {
+      "kod": "UPN350",
+      "tanim": "UPN 350",
+      "kg_m": 60.6,
+      "tip": "UPN",
+      "h": 350,
+      "b": 100,
+      "tw": 14.0,
+      "tf": 16.0
+    },
+    {
+      "kod": "UPN380",
+      "tanim": "UPN 380",
+      "kg_m": 63.1,
+      "tip": "UPN",
+      "h": 380,
+      "b": 102,
+      "tw": 13.5,
+      "tf": 16.0
+    },
+    {
+      "kod": "UPN400",
+      "tanim": "UPN 400",
+      "kg_m": 71.8,
+      "tip": "UPN",
+      "h": 400,
+      "b": 110,
+      "tw": 14.0,
+      "tf": 18.0
+    },
+    {
+      "kod": "UAP80",
+      "tanim": "UAP 80",
+      "kg_m": 8.15,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP100",
+      "tanim": "UAP 100",
+      "kg_m": 10.6,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP125",
+      "tanim": "UAP 125",
+      "kg_m": 14.2,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP150",
+      "tanim": "UAP 150",
+      "kg_m": 18.2,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP175",
+      "tanim": "UAP 175",
+      "kg_m": 22.5,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP200",
+      "tanim": "UAP 200",
+      "kg_m": 27.2,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP250",
+      "tanim": "UAP 250",
+      "kg_m": 39.6,
+      "tip": "UAP"
+    },
+    {
+      "kod": "UAP300",
+      "tanim": "UAP 300",
+      "kg_m": 54.0,
+      "tip": "UAP"
+    },
+    {
+      "kod": "T20x3",
+      "tanim": "T Profil 20x3",
+      "kg_m": 0.94,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T25x4",
+      "tanim": "T Profil 25x4",
+      "kg_m": 1.57,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T30x4",
+      "tanim": "T Profil 30x4",
+      "kg_m": 1.88,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T40x5",
+      "tanim": "T Profil 40x5",
+      "kg_m": 3.14,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T50x5",
+      "tanim": "T Profil 50x5",
+      "kg_m": 3.93,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T50x6",
+      "tanim": "T Profil 50x6",
+      "kg_m": 4.71,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T60x6",
+      "tanim": "T Profil 60x6",
+      "kg_m": 5.65,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T60x8",
+      "tanim": "T Profil 60x8",
+      "kg_m": 7.54,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T70x7",
+      "tanim": "T Profil 70x7",
+      "kg_m": 7.7,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T80x8",
+      "tanim": "T Profil 80x8",
+      "kg_m": 10.1,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T100x10",
+      "tanim": "T Profil 100x10",
+      "kg_m": 15.7,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "T120x12",
+      "tanim": "T Profil 120x12",
+      "kg_m": 22.6,
+      "tip": "T Profil"
+    },
+    {
+      "kod": "L20*3",
+      "tanim": "Köşebent 20x20x3",
+      "kg_m": 0.88,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L25*3",
+      "tanim": "Köşebent 25x25x3",
+      "kg_m": 1.12,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L30*3",
+      "tanim": "Köşebent 30x30x3",
+      "kg_m": 1.36,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L30*4",
+      "tanim": "Köşebent 30x30x4",
+      "kg_m": 1.78,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L35*4",
+      "tanim": "Köşebent 35x35x4",
+      "kg_m": 2.09,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L40*4",
+      "tanim": "Köşebent 40x40x4",
+      "kg_m": 2.42,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L40*5",
+      "tanim": "Köşebent 40x40x5",
+      "kg_m": 2.97,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L45*4.5",
+      "tanim": "Köşebent 45x45x4.5",
+      "kg_m": 3.06,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L50*5",
+      "tanim": "Köşebent 50x50x5",
+      "kg_m": 3.77,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L50*6",
+      "tanim": "Köşebent 50x50x6",
+      "kg_m": 4.47,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L60*5",
+      "tanim": "Köşebent 60x60x5",
+      "kg_m": 4.57,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L60*6",
+      "tanim": "Köşebent 60x60x6",
+      "kg_m": 5.42,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L60*8",
+      "tanim": "Köşebent 60x60x8",
+      "kg_m": 7.09,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L65*7",
+      "tanim": "Köşebent 65x65x7",
+      "kg_m": 6.84,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L70*7",
+      "tanim": "Köşebent 70x70x7",
+      "kg_m": 7.38,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L75*6",
+      "tanim": "Köşebent 75x75x6",
+      "kg_m": 6.85,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L75*8",
+      "tanim": "Köşebent 75x75x8",
+      "kg_m": 8.99,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L80*6",
+      "tanim": "Köşebent 80x80x6",
+      "kg_m": 7.34,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L80*8",
+      "tanim": "Köşebent 80x80x8",
+      "kg_m": 9.63,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L80*10",
+      "tanim": "Köşebent 80x80x10",
+      "kg_m": 11.9,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L90*7",
+      "tanim": "Köşebent 90x90x7",
+      "kg_m": 9.61,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L90*9",
+      "tanim": "Köşebent 90x90x9",
+      "kg_m": 12.2,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L100*8",
+      "tanim": "Köşebent 100x100x8",
+      "kg_m": 12.2,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L100*10",
+      "tanim": "Köşebent 100x100x10",
+      "kg_m": 15.0,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L100*12",
+      "tanim": "Köşebent 100x100x12",
+      "kg_m": 17.8,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L120*10",
+      "tanim": "Köşebent 120x120x10",
+      "kg_m": 18.2,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L120*12",
+      "tanim": "Köşebent 120x120x12",
+      "kg_m": 21.6,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L130*12",
+      "tanim": "Köşebent 130x130x12",
+      "kg_m": 23.6,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L150*12",
+      "tanim": "Köşebent 150x150x12",
+      "kg_m": 27.3,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L150*15",
+      "tanim": "Köşebent 150x150x15",
+      "kg_m": 33.8,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L160*15",
+      "tanim": "Köşebent 160x160x15",
+      "kg_m": 36.5,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L160*16",
+      "tanim": "Köşebent 160x160x16",
+      "kg_m": 38.4,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L180*16",
+      "tanim": "Köşebent 180x180x16",
+      "kg_m": 43.8,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L180*18",
+      "tanim": "Köşebent 180x180x18",
+      "kg_m": 49.1,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L200*16",
+      "tanim": "Köşebent 200x200x16",
+      "kg_m": 49.1,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L200*20",
+      "tanim": "Köşebent 200x200x20",
+      "kg_m": 60.0,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L200*24",
+      "tanim": "Köşebent 200x200x24",
+      "kg_m": 71.1,
+      "tip": "Köşebent"
+    },
+    {
+      "kod": "L60*40*5",
+      "tanim": "Eşit Olmayan Köşebent 60x40x5",
+      "kg_m": 3.77,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L65*50*6",
+      "tanim": "Eşit Olmayan Köşebent 65x50x6",
+      "kg_m": 5.16,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L75*50*6",
+      "tanim": "Eşit Olmayan Köşebent 75x50x6",
+      "kg_m": 5.65,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L80*40*6",
+      "tanim": "Eşit Olmayan Köşebent 80x40x6",
+      "kg_m": 5.41,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L80*60*7",
+      "tanim": "Eşit Olmayan Köşebent 80x60x7",
+      "kg_m": 7.36,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L100*65*7",
+      "tanim": "Eşit Olmayan Köşebent 100x65x7",
+      "kg_m": 8.77,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L100*75*8",
+      "tanim": "Eşit Olmayan Köşebent 100x75x8",
+      "kg_m": 11.0,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L120*80*8",
+      "tanim": "Eşit Olmayan Köşebent 120x80x8",
+      "kg_m": 12.2,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L125*75*8",
+      "tanim": "Eşit Olmayan Köşebent 125x75x8",
+      "kg_m": 12.2,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L130*65*8",
+      "tanim": "Eşit Olmayan Köşebent 130x65x8",
+      "kg_m": 11.6,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L150*75*9",
+      "tanim": "Eşit Olmayan Köşebent 150x75x9",
+      "kg_m": 15.1,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L150*90*10",
+      "tanim": "Eşit Olmayan Köşebent 150x90x10",
+      "kg_m": 18.5,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L160*80*10",
+      "tanim": "Eşit Olmayan Köşebent 160x80x10",
+      "kg_m": 18.5,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L200*100*10",
+      "tanim": "Eşit Olmayan Köşebent 200x100x10",
+      "kg_m": 23.0,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "L200*150*12",
+      "tanim": "Eşit Olmayan Köşebent 200x150x12",
+      "kg_m": 33.7,
+      "tip": "Köşebent (Eşit Olmayan)"
+    },
+    {
+      "kod": "RHS20x20x2",
+      "tanim": "Kare Profil 20x20x2",
+      "kg_m": 1.12,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS25x25x2",
+      "tanim": "Kare Profil 25x25x2",
+      "kg_m": 1.42,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS30x30x2",
+      "tanim": "Kare Profil 30x30x2",
+      "kg_m": 1.73,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS30x30x3",
+      "tanim": "Kare Profil 30x30x3",
+      "kg_m": 2.55,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS40x40x2",
+      "tanim": "Kare Profil 40x40x2",
+      "kg_m": 2.35,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS40x40x3",
+      "tanim": "Kare Profil 40x40x3",
+      "kg_m": 3.45,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS40x40x4",
+      "tanim": "Kare Profil 40x40x4",
+      "kg_m": 4.47,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS50x50x2",
+      "tanim": "Kare Profil 50x50x2",
+      "kg_m": 2.97,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS50x50x3",
+      "tanim": "Kare Profil 50x50x3",
+      "kg_m": 4.35,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS50x50x4",
+      "tanim": "Kare Profil 50x50x4",
+      "kg_m": 5.72,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS50x50x5",
+      "tanim": "Kare Profil 50x50x5",
+      "kg_m": 7.03,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x60x3",
+      "tanim": "Kare Profil 60x60x3",
+      "kg_m": 5.29,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x60x4",
+      "tanim": "Kare Profil 60x60x4",
+      "kg_m": 6.97,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x60x5",
+      "tanim": "Kare Profil 60x60x5",
+      "kg_m": 8.59,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS70x70x3",
+      "tanim": "Kare Profil 70x70x3",
+      "kg_m": 6.24,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS70x70x4",
+      "tanim": "Kare Profil 70x70x4",
+      "kg_m": 8.22,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS70x70x5",
+      "tanim": "Kare Profil 70x70x5",
+      "kg_m": 10.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x80x3",
+      "tanim": "Kare Profil 80x80x3",
+      "kg_m": 7.18,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x80x4",
+      "tanim": "Kare Profil 80x80x4",
+      "kg_m": 9.48,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x80x5",
+      "tanim": "Kare Profil 80x80x5",
+      "kg_m": 11.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x80x6",
+      "tanim": "Kare Profil 80x80x6",
+      "kg_m": 13.8,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS90x90x4",
+      "tanim": "Kare Profil 90x90x4",
+      "kg_m": 10.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS90x90x5",
+      "tanim": "Kare Profil 90x90x5",
+      "kg_m": 13.3,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x100x3",
+      "tanim": "Kare Profil 100x100x3",
+      "kg_m": 9.07,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x100x4",
+      "tanim": "Kare Profil 100x100x4",
+      "kg_m": 11.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x100x5",
+      "tanim": "Kare Profil 100x100x5",
+      "kg_m": 14.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x100x6",
+      "tanim": "Kare Profil 100x100x6",
+      "kg_m": 17.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x100x8",
+      "tanim": "Kare Profil 100x100x8",
+      "kg_m": 22.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x120x4",
+      "tanim": "Kare Profil 120x120x4",
+      "kg_m": 14.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x120x5",
+      "tanim": "Kare Profil 120x120x5",
+      "kg_m": 17.8,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x120x6",
+      "tanim": "Kare Profil 120x120x6",
+      "kg_m": 21.2,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x120x8",
+      "tanim": "Kare Profil 120x120x8",
+      "kg_m": 27.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS140x140x5",
+      "tanim": "Kare Profil 140x140x5",
+      "kg_m": 20.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS140x140x6",
+      "tanim": "Kare Profil 140x140x6",
+      "kg_m": 24.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS140x140x8",
+      "tanim": "Kare Profil 140x140x8",
+      "kg_m": 32.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x150x5",
+      "tanim": "Kare Profil 150x150x5",
+      "kg_m": 22.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x150x6",
+      "tanim": "Kare Profil 150x150x6",
+      "kg_m": 26.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x150x8",
+      "tanim": "Kare Profil 150x150x8",
+      "kg_m": 35.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x150x10",
+      "tanim": "Kare Profil 150x150x10",
+      "kg_m": 43.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS160x160x6",
+      "tanim": "Kare Profil 160x160x6",
+      "kg_m": 28.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS160x160x8",
+      "tanim": "Kare Profil 160x160x8",
+      "kg_m": 37.6,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS180x180x6",
+      "tanim": "Kare Profil 180x180x6",
+      "kg_m": 32.2,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS180x180x8",
+      "tanim": "Kare Profil 180x180x8",
+      "kg_m": 42.6,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x200x6",
+      "tanim": "Kare Profil 200x200x6",
+      "kg_m": 36.0,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x200x8",
+      "tanim": "Kare Profil 200x200x8",
+      "kg_m": 47.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x200x10",
+      "tanim": "Kare Profil 200x200x10",
+      "kg_m": 58.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x200x12",
+      "tanim": "Kare Profil 200x200x12",
+      "kg_m": 69.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS220x220x8",
+      "tanim": "Kare Profil 220x220x8",
+      "kg_m": 52.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS220x220x10",
+      "tanim": "Kare Profil 220x220x10",
+      "kg_m": 64.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS250x250x8",
+      "tanim": "Kare Profil 250x250x8",
+      "kg_m": 59.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS250x250x10",
+      "tanim": "Kare Profil 250x250x10",
+      "kg_m": 74.3,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS250x250x12",
+      "tanim": "Kare Profil 250x250x12",
+      "kg_m": 88.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS300x300x8",
+      "tanim": "Kare Profil 300x300x8",
+      "kg_m": 72.8,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS300x300x10",
+      "tanim": "Kare Profil 300x300x10",
+      "kg_m": 90.2,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS300x300x12",
+      "tanim": "Kare Profil 300x300x12",
+      "kg_m": 107.0,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS50x30x3",
+      "tanim": "Dikdörtgen Profil 50x30x3",
+      "kg_m": 3.45,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x30x3",
+      "tanim": "Dikdörtgen Profil 60x30x3",
+      "kg_m": 3.77,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x40x3",
+      "tanim": "Dikdörtgen Profil 60x40x3",
+      "kg_m": 4.35,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS60x40x4",
+      "tanim": "Dikdörtgen Profil 60x40x4",
+      "kg_m": 5.72,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS70x50x3",
+      "tanim": "Dikdörtgen Profil 70x50x3",
+      "kg_m": 5.29,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS70x50x4",
+      "tanim": "Dikdörtgen Profil 70x50x4",
+      "kg_m": 6.97,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x40x3",
+      "tanim": "Dikdörtgen Profil 80x40x3",
+      "kg_m": 5.29,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x40x4",
+      "tanim": "Dikdörtgen Profil 80x40x4",
+      "kg_m": 6.97,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x60x3",
+      "tanim": "Dikdörtgen Profil 80x60x3",
+      "kg_m": 6.24,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x60x4",
+      "tanim": "Dikdörtgen Profil 80x60x4",
+      "kg_m": 7.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS80x60x5",
+      "tanim": "Dikdörtgen Profil 80x60x5",
+      "kg_m": 9.59,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x40x4",
+      "tanim": "Dikdörtgen Profil 100x40x4",
+      "kg_m": 7.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x50x3",
+      "tanim": "Dikdörtgen Profil 100x50x3",
+      "kg_m": 6.24,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x50x4",
+      "tanim": "Dikdörtgen Profil 100x50x4",
+      "kg_m": 7.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x50x5",
+      "tanim": "Dikdörtgen Profil 100x50x5",
+      "kg_m": 9.59,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x60x4",
+      "tanim": "Dikdörtgen Profil 100x60x4",
+      "kg_m": 8.22,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x60x5",
+      "tanim": "Dikdörtgen Profil 100x60x5",
+      "kg_m": 10.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x80x4",
+      "tanim": "Dikdörtgen Profil 100x80x4",
+      "kg_m": 9.48,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS100x80x5",
+      "tanim": "Dikdörtgen Profil 100x80x5",
+      "kg_m": 11.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x60x4",
+      "tanim": "Dikdörtgen Profil 120x60x4",
+      "kg_m": 9.87,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x60x5",
+      "tanim": "Dikdörtgen Profil 120x60x5",
+      "kg_m": 12.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x80x4",
+      "tanim": "Dikdörtgen Profil 120x80x4",
+      "kg_m": 11.0,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x80x5",
+      "tanim": "Dikdörtgen Profil 120x80x5",
+      "kg_m": 13.0,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS120x80x6",
+      "tanim": "Dikdörtgen Profil 120x80x6",
+      "kg_m": 15.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x50x4",
+      "tanim": "Dikdörtgen Profil 150x50x4",
+      "kg_m": 11.0,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x50x5",
+      "tanim": "Dikdörtgen Profil 150x50x5",
+      "kg_m": 13.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x100x4",
+      "tanim": "Dikdörtgen Profil 150x100x4",
+      "kg_m": 15.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x100x5",
+      "tanim": "Dikdörtgen Profil 150x100x5",
+      "kg_m": 19.3,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x100x6",
+      "tanim": "Dikdörtgen Profil 150x100x6",
+      "kg_m": 22.8,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS150x100x8",
+      "tanim": "Dikdörtgen Profil 150x100x8",
+      "kg_m": 29.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS160x80x5",
+      "tanim": "Dikdörtgen Profil 160x80x5",
+      "kg_m": 18.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS160x80x6",
+      "tanim": "Dikdörtgen Profil 160x80x6",
+      "kg_m": 21.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS180x100x5",
+      "tanim": "Dikdörtgen Profil 180x100x5",
+      "kg_m": 21.6,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS180x100x6",
+      "tanim": "Dikdörtgen Profil 180x100x6",
+      "kg_m": 25.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x100x5",
+      "tanim": "Dikdörtgen Profil 200x100x5",
+      "kg_m": 22.6,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x100x6",
+      "tanim": "Dikdörtgen Profil 200x100x6",
+      "kg_m": 28.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x100x8",
+      "tanim": "Dikdörtgen Profil 200x100x8",
+      "kg_m": 36.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x120x6",
+      "tanim": "Dikdörtgen Profil 200x120x6",
+      "kg_m": 30.3,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS200x120x8",
+      "tanim": "Dikdörtgen Profil 200x120x8",
+      "kg_m": 39.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS250x150x6",
+      "tanim": "Dikdörtgen Profil 250x150x6",
+      "kg_m": 36.9,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS250x150x8",
+      "tanim": "Dikdörtgen Profil 250x150x8",
+      "kg_m": 48.5,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS260x180x8",
+      "tanim": "Dikdörtgen Profil 260x180x8",
+      "kg_m": 57.7,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS300x200x8",
+      "tanim": "Dikdörtgen Profil 300x200x8",
+      "kg_m": 65.1,
+      "tip": "RHS"
+    },
+    {
+      "kod": "RHS300x200x10",
+      "tanim": "Dikdörtgen Profil 300x200x10",
+      "kg_m": 80.4,
+      "tip": "RHS"
+    },
+    {
+      "kod": "CHS21.3x2.3",
+      "tanim": "Yuvarlak Boru 21.3x2.3",
+      "kg_m": 1.08,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS26.9x2.3",
+      "tanim": "Yuvarlak Boru 26.9x2.3",
+      "kg_m": 1.38,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS33.7x2.6",
+      "tanim": "Yuvarlak Boru 33.7x2.6",
+      "kg_m": 2.02,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS33.7x3.2",
+      "tanim": "Yuvarlak Boru 33.7x3.2",
+      "kg_m": 2.41,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS42.4x2.6",
+      "tanim": "Yuvarlak Boru 42.4x2.6",
+      "kg_m": 2.55,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS42.4x3.2",
+      "tanim": "Yuvarlak Boru 42.4x3.2",
+      "kg_m": 3.09,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS48.3x2.6",
+      "tanim": "Yuvarlak Boru 48.3x2.6",
+      "kg_m": 2.93,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS48.3x3.2",
+      "tanim": "Yuvarlak Boru 48.3x3.2",
+      "kg_m": 3.56,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS48.3x4.0",
+      "tanim": "Yuvarlak Boru 48.3x4.0",
+      "kg_m": 4.37,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS60.3x2.9",
+      "tanim": "Yuvarlak Boru 60.3x2.9",
+      "kg_m": 4.11,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS60.3x3.2",
+      "tanim": "Yuvarlak Boru 60.3x3.2",
+      "kg_m": 4.51,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS60.3x4.0",
+      "tanim": "Yuvarlak Boru 60.3x4.0",
+      "kg_m": 5.55,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS60.3x5.0",
+      "tanim": "Yuvarlak Boru 60.3x5.0",
+      "kg_m": 6.82,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS76.1x3.2",
+      "tanim": "Yuvarlak Boru 76.1x3.2",
+      "kg_m": 5.75,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS76.1x4.0",
+      "tanim": "Yuvarlak Boru 76.1x4.0",
+      "kg_m": 7.11,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS76.1x5.0",
+      "tanim": "Yuvarlak Boru 76.1x5.0",
+      "kg_m": 8.77,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS88.9x3.2",
+      "tanim": "Yuvarlak Boru 88.9x3.2",
+      "kg_m": 6.76,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS88.9x4.0",
+      "tanim": "Yuvarlak Boru 88.9x4.0",
+      "kg_m": 8.38,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS88.9x5.0",
+      "tanim": "Yuvarlak Boru 88.9x5.0",
+      "kg_m": 10.3,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS88.9x6.3",
+      "tanim": "Yuvarlak Boru 88.9x6.3",
+      "kg_m": 12.8,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS101.6x3.6",
+      "tanim": "Yuvarlak Boru 101.6x3.6",
+      "kg_m": 8.7,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS101.6x4.0",
+      "tanim": "Yuvarlak Boru 101.6x4.0",
+      "kg_m": 9.63,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS101.6x5.0",
+      "tanim": "Yuvarlak Boru 101.6x5.0",
+      "kg_m": 11.9,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS114.3x3.6",
+      "tanim": "Yuvarlak Boru 114.3x3.6",
+      "kg_m": 9.83,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS114.3x4.0",
+      "tanim": "Yuvarlak Boru 114.3x4.0",
+      "kg_m": 10.9,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS114.3x5.0",
+      "tanim": "Yuvarlak Boru 114.3x5.0",
+      "kg_m": 13.5,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS114.3x6.3",
+      "tanim": "Yuvarlak Boru 114.3x6.3",
+      "kg_m": 16.8,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS127x4.0",
+      "tanim": "Yuvarlak Boru 127x4.0",
+      "kg_m": 12.1,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS127x5.0",
+      "tanim": "Yuvarlak Boru 127x5.0",
+      "kg_m": 15.0,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS139.7x4.0",
+      "tanim": "Yuvarlak Boru 139.7x4.0",
+      "kg_m": 13.4,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS139.7x5.0",
+      "tanim": "Yuvarlak Boru 139.7x5.0",
+      "kg_m": 16.6,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS139.7x6.3",
+      "tanim": "Yuvarlak Boru 139.7x6.3",
+      "kg_m": 20.7,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS168.3x4.5",
+      "tanim": "Yuvarlak Boru 168.3x4.5",
+      "kg_m": 18.1,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS168.3x5.0",
+      "tanim": "Yuvarlak Boru 168.3x5.0",
+      "kg_m": 20.1,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS168.3x6.3",
+      "tanim": "Yuvarlak Boru 168.3x6.3",
+      "kg_m": 25.2,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS168.3x8.0",
+      "tanim": "Yuvarlak Boru 168.3x8.0",
+      "kg_m": 31.6,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS193.7x5.0",
+      "tanim": "Yuvarlak Boru 193.7x5.0",
+      "kg_m": 23.3,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS193.7x6.0",
+      "tanim": "Yuvarlak Boru 193.7x6.0",
+      "kg_m": 27.8,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS193.7x8.0",
+      "tanim": "Yuvarlak Boru 193.7x8.0",
+      "kg_m": 36.6,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS219.1x5.0",
+      "tanim": "Yuvarlak Boru 219.1x5.0",
+      "kg_m": 26.4,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS219.1x6.0",
+      "tanim": "Yuvarlak Boru 219.1x6.0",
+      "kg_m": 31.5,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS219.1x8.0",
+      "tanim": "Yuvarlak Boru 219.1x8.0",
+      "kg_m": 41.6,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS219.1x10.0",
+      "tanim": "Yuvarlak Boru 219.1x10.0",
+      "kg_m": 51.6,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS244.5x6.0",
+      "tanim": "Yuvarlak Boru 244.5x6.0",
+      "kg_m": 35.3,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS244.5x8.0",
+      "tanim": "Yuvarlak Boru 244.5x8.0",
+      "kg_m": 46.7,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS244.5x10.0",
+      "tanim": "Yuvarlak Boru 244.5x10.0",
+      "kg_m": 57.8,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS273x6.0",
+      "tanim": "Yuvarlak Boru 273x6.0",
+      "kg_m": 39.5,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS273x8.0",
+      "tanim": "Yuvarlak Boru 273x8.0",
+      "kg_m": 52.3,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS273x10.0",
+      "tanim": "Yuvarlak Boru 273x10.0",
+      "kg_m": 64.9,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS323.9x8.0",
+      "tanim": "Yuvarlak Boru 323.9x8.0",
+      "kg_m": 62.3,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS323.9x10.0",
+      "tanim": "Yuvarlak Boru 323.9x10.0",
+      "kg_m": 77.4,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS355.6x8.0",
+      "tanim": "Yuvarlak Boru 355.6x8.0",
+      "kg_m": 68.5,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS355.6x10.0",
+      "tanim": "Yuvarlak Boru 355.6x10.0",
+      "kg_m": 85.2,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS406.4x10.0",
+      "tanim": "Yuvarlak Boru 406.4x10.0",
+      "kg_m": 97.8,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS457x10.0",
+      "tanim": "Yuvarlak Boru 457x10.0",
+      "kg_m": 110.0,
+      "tip": "CHS"
+    },
+    {
+      "kod": "CHS508x10.0",
+      "tanim": "Yuvarlak Boru 508x10.0",
+      "kg_m": 123.0,
+      "tip": "CHS"
+    },
+    {
+      "kod": "FB15x3",
+      "tanim": "Lama 15x3",
+      "kg_m": 0.35,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB20x3",
+      "tanim": "Lama 20x3",
+      "kg_m": 0.47,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB20x4",
+      "tanim": "Lama 20x4",
+      "kg_m": 0.63,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB20x5",
+      "tanim": "Lama 20x5",
+      "kg_m": 0.79,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB25x3",
+      "tanim": "Lama 25x3",
+      "kg_m": 0.59,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB25x4",
+      "tanim": "Lama 25x4",
+      "kg_m": 0.79,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB25x5",
+      "tanim": "Lama 25x5",
+      "kg_m": 0.98,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB30x3",
+      "tanim": "Lama 30x3",
+      "kg_m": 0.71,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB30x4",
+      "tanim": "Lama 30x4",
+      "kg_m": 0.94,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB30x5",
+      "tanim": "Lama 30x5",
+      "kg_m": 1.18,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB30x6",
+      "tanim": "Lama 30x6",
+      "kg_m": 1.41,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB35x4",
+      "tanim": "Lama 35x4",
+      "kg_m": 1.1,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB35x5",
+      "tanim": "Lama 35x5",
+      "kg_m": 1.37,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB40x4",
+      "tanim": "Lama 40x4",
+      "kg_m": 1.26,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB40x5",
+      "tanim": "Lama 40x5",
+      "kg_m": 1.57,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB40x6",
+      "tanim": "Lama 40x6",
+      "kg_m": 1.88,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB40x8",
+      "tanim": "Lama 40x8",
+      "kg_m": 2.51,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB45x5",
+      "tanim": "Lama 45x5",
+      "kg_m": 1.77,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB50x4",
+      "tanim": "Lama 50x4",
+      "kg_m": 1.57,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB50x5",
+      "tanim": "Lama 50x5",
+      "kg_m": 1.96,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB50x6",
+      "tanim": "Lama 50x6",
+      "kg_m": 2.36,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB50x8",
+      "tanim": "Lama 50x8",
+      "kg_m": 3.14,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB50x10",
+      "tanim": "Lama 50x10",
+      "kg_m": 3.93,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB60x5",
+      "tanim": "Lama 60x5",
+      "kg_m": 2.36,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB60x6",
+      "tanim": "Lama 60x6",
+      "kg_m": 2.83,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB60x8",
+      "tanim": "Lama 60x8",
+      "kg_m": 3.77,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB60x10",
+      "tanim": "Lama 60x10",
+      "kg_m": 4.71,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB60x12",
+      "tanim": "Lama 60x12",
+      "kg_m": 5.65,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB70x6",
+      "tanim": "Lama 70x6",
+      "kg_m": 3.3,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB70x8",
+      "tanim": "Lama 70x8",
+      "kg_m": 4.4,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB70x10",
+      "tanim": "Lama 70x10",
+      "kg_m": 5.5,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB80x6",
+      "tanim": "Lama 80x6",
+      "kg_m": 3.77,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB80x8",
+      "tanim": "Lama 80x8",
+      "kg_m": 5.03,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB80x10",
+      "tanim": "Lama 80x10",
+      "kg_m": 6.28,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB80x12",
+      "tanim": "Lama 80x12",
+      "kg_m": 7.54,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB100x6",
+      "tanim": "Lama 100x6",
+      "kg_m": 4.71,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB100x8",
+      "tanim": "Lama 100x8",
+      "kg_m": 6.28,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB100x10",
+      "tanim": "Lama 100x10",
+      "kg_m": 7.85,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB100x12",
+      "tanim": "Lama 100x12",
+      "kg_m": 9.42,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB100x15",
+      "tanim": "Lama 100x15",
+      "kg_m": 11.8,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB120x8",
+      "tanim": "Lama 120x8",
+      "kg_m": 7.54,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB120x10",
+      "tanim": "Lama 120x10",
+      "kg_m": 9.42,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB120x12",
+      "tanim": "Lama 120x12",
+      "kg_m": 11.3,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB120x15",
+      "tanim": "Lama 120x15",
+      "kg_m": 14.1,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB150x8",
+      "tanim": "Lama 150x8",
+      "kg_m": 9.42,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB150x10",
+      "tanim": "Lama 150x10",
+      "kg_m": 11.8,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB150x12",
+      "tanim": "Lama 150x12",
+      "kg_m": 14.1,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB150x15",
+      "tanim": "Lama 150x15",
+      "kg_m": 17.7,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB150x20",
+      "tanim": "Lama 150x20",
+      "kg_m": 23.6,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB180x10",
+      "tanim": "Lama 180x10",
+      "kg_m": 14.1,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB180x12",
+      "tanim": "Lama 180x12",
+      "kg_m": 16.9,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB180x15",
+      "tanim": "Lama 180x15",
+      "kg_m": 21.2,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB200x10",
+      "tanim": "Lama 200x10",
+      "kg_m": 15.7,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB200x12",
+      "tanim": "Lama 200x12",
+      "kg_m": 18.8,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB200x15",
+      "tanim": "Lama 200x15",
+      "kg_m": 23.6,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB200x20",
+      "tanim": "Lama 200x20",
+      "kg_m": 31.4,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB200x25",
+      "tanim": "Lama 200x25",
+      "kg_m": 39.3,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB250x15",
+      "tanim": "Lama 250x15",
+      "kg_m": 29.4,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB250x20",
+      "tanim": "Lama 250x20",
+      "kg_m": 39.3,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB300x15",
+      "tanim": "Lama 300x15",
+      "kg_m": 35.3,
+      "tip": "Lama"
+    },
+    {
+      "kod": "FB300x20",
+      "tanim": "Lama 300x20",
+      "kg_m": 47.1,
+      "tip": "Lama"
+    },
+    {
+      "kod": "RD6",
+      "tanim": "Yuvarlak Çubuk Ø6",
+      "kg_m": 0.22,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD8",
+      "tanim": "Yuvarlak Çubuk Ø8",
+      "kg_m": 0.4,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD10",
+      "tanim": "Yuvarlak Çubuk Ø10",
+      "kg_m": 0.62,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD12",
+      "tanim": "Yuvarlak Çubuk Ø12",
+      "kg_m": 0.89,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD14",
+      "tanim": "Yuvarlak Çubuk Ø14",
+      "kg_m": 1.21,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD16",
+      "tanim": "Yuvarlak Çubuk Ø16",
+      "kg_m": 1.58,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD18",
+      "tanim": "Yuvarlak Çubuk Ø18",
+      "kg_m": 2.0,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD20",
+      "tanim": "Yuvarlak Çubuk Ø20",
+      "kg_m": 2.47,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD22",
+      "tanim": "Yuvarlak Çubuk Ø22",
+      "kg_m": 2.98,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD25",
+      "tanim": "Yuvarlak Çubuk Ø25",
+      "kg_m": 3.85,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD28",
+      "tanim": "Yuvarlak Çubuk Ø28",
+      "kg_m": 4.83,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD30",
+      "tanim": "Yuvarlak Çubuk Ø30",
+      "kg_m": 5.55,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD32",
+      "tanim": "Yuvarlak Çubuk Ø32",
+      "kg_m": 6.31,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD35",
+      "tanim": "Yuvarlak Çubuk Ø35",
+      "kg_m": 7.55,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD38",
+      "tanim": "Yuvarlak Çubuk Ø38",
+      "kg_m": 8.9,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD40",
+      "tanim": "Yuvarlak Çubuk Ø40",
+      "kg_m": 9.86,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD45",
+      "tanim": "Yuvarlak Çubuk Ø45",
+      "kg_m": 12.5,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD50",
+      "tanim": "Yuvarlak Çubuk Ø50",
+      "kg_m": 15.4,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD55",
+      "tanim": "Yuvarlak Çubuk Ø55",
+      "kg_m": 18.6,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD60",
+      "tanim": "Yuvarlak Çubuk Ø60",
+      "kg_m": 22.2,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD65",
+      "tanim": "Yuvarlak Çubuk Ø65",
+      "kg_m": 26.0,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD70",
+      "tanim": "Yuvarlak Çubuk Ø70",
+      "kg_m": 30.2,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD80",
+      "tanim": "Yuvarlak Çubuk Ø80",
+      "kg_m": 39.5,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD90",
+      "tanim": "Yuvarlak Çubuk Ø90",
+      "kg_m": 50.0,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "RD100",
+      "tanim": "Yuvarlak Çubuk Ø100",
+      "kg_m": 61.7,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ10",
+      "tanim": "Kare Çubuk 10x10",
+      "kg_m": 0.79,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ12",
+      "tanim": "Kare Çubuk 12x12",
+      "kg_m": 1.13,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ14",
+      "tanim": "Kare Çubuk 14x14",
+      "kg_m": 1.54,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ16",
+      "tanim": "Kare Çubuk 16x16",
+      "kg_m": 2.01,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ20",
+      "tanim": "Kare Çubuk 20x20",
+      "kg_m": 3.14,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ22",
+      "tanim": "Kare Çubuk 22x22",
+      "kg_m": 3.8,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ25",
+      "tanim": "Kare Çubuk 25x25",
+      "kg_m": 4.91,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ28",
+      "tanim": "Kare Çubuk 28x28",
+      "kg_m": 6.15,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ30",
+      "tanim": "Kare Çubuk 30x30",
+      "kg_m": 7.07,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ32",
+      "tanim": "Kare Çubuk 32x32",
+      "kg_m": 8.04,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ35",
+      "tanim": "Kare Çubuk 35x35",
+      "kg_m": 9.62,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ40",
+      "tanim": "Kare Çubuk 40x40",
+      "kg_m": 12.6,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ45",
+      "tanim": "Kare Çubuk 45x45",
+      "kg_m": 15.9,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ50",
+      "tanim": "Kare Çubuk 50x50",
+      "kg_m": 19.6,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ55",
+      "tanim": "Kare Çubuk 55x55",
+      "kg_m": 23.7,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ60",
+      "tanim": "Kare Çubuk 60x60",
+      "kg_m": 28.3,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ70",
+      "tanim": "Kare Çubuk 70x70",
+      "kg_m": 38.5,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ80",
+      "tanim": "Kare Çubuk 80x80",
+      "kg_m": 50.2,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ90",
+      "tanim": "Kare Çubuk 90x90",
+      "kg_m": 63.6,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "SQ100",
+      "tanim": "Kare Çubuk 100x100",
+      "kg_m": 78.5,
+      "tip": "Çubuk"
+    },
+    {
+      "kod": "PL2",
+      "tanim": "Sac Levha t=2",
+      "kg_m": 15.7,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL2.5",
+      "tanim": "Sac Levha t=2.5",
+      "kg_m": 19.6,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL3",
+      "tanim": "Sac Levha t=3",
+      "kg_m": 23.6,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL4",
+      "tanim": "Sac Levha t=4",
+      "kg_m": 31.4,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL5",
+      "tanim": "Sac Levha t=5",
+      "kg_m": 39.3,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL6",
+      "tanim": "Sac Levha t=6",
+      "kg_m": 47.1,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL8",
+      "tanim": "Sac Levha t=8",
+      "kg_m": 62.8,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL10",
+      "tanim": "Sac Levha t=10",
+      "kg_m": 78.5,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL12",
+      "tanim": "Sac Levha t=12",
+      "kg_m": 94.2,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL14",
+      "tanim": "Sac Levha t=14",
+      "kg_m": 109.9,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL15",
+      "tanim": "Sac Levha t=15",
+      "kg_m": 117.8,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL16",
+      "tanim": "Sac Levha t=16",
+      "kg_m": 125.6,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL18",
+      "tanim": "Sac Levha t=18",
+      "kg_m": 141.3,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL20",
+      "tanim": "Sac Levha t=20",
+      "kg_m": 157.0,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL22",
+      "tanim": "Sac Levha t=22",
+      "kg_m": 172.7,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL25",
+      "tanim": "Sac Levha t=25",
+      "kg_m": 196.3,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL28",
+      "tanim": "Sac Levha t=28",
+      "kg_m": 219.8,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL30",
+      "tanim": "Sac Levha t=30",
+      "kg_m": 235.5,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL32",
+      "tanim": "Sac Levha t=32",
+      "kg_m": 251.2,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL35",
+      "tanim": "Sac Levha t=35",
+      "kg_m": 274.8,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL40",
+      "tanim": "Sac Levha t=40",
+      "kg_m": 314.0,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL45",
+      "tanim": "Sac Levha t=45",
+      "kg_m": 353.3,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL50",
+      "tanim": "Sac Levha t=50",
+      "kg_m": 392.5,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL60",
+      "tanim": "Sac Levha t=60",
+      "kg_m": 471.0,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL70",
+      "tanim": "Sac Levha t=70",
+      "kg_m": 549.5,
+      "tip": "Levha"
+    },
+    {
+      "kod": "PL80",
+      "tanim": "Sac Levha t=80",
+      "kg_m": 628.0,
+      "tip": "Levha"
+    },
+    {
+      "kod": "Diğer",
+      "tanim": "Diğer / Özel Profil",
+      "kg_m": 0.0,
+      "tip": "Diğer"
+    },
+    {
+      "kod": "W4X13",
+      "tanim": "W 4x13",
+      "kg_m": 19.35,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W5X16",
+      "tanim": "W 5x16",
+      "kg_m": 23.81,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W5X19",
+      "tanim": "W 5x19",
+      "kg_m": 28.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X8.5",
+      "tanim": "W 6x8.5",
+      "kg_m": 12.65,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X9",
+      "tanim": "W 6x9",
+      "kg_m": 13.39,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X12",
+      "tanim": "W 6x12",
+      "kg_m": 17.86,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X15",
+      "tanim": "W 6x15",
+      "kg_m": 22.32,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X16",
+      "tanim": "W 6x16",
+      "kg_m": 23.81,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X20",
+      "tanim": "W 6x20",
+      "kg_m": 29.76,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W6X25",
+      "tanim": "W 6x25",
+      "kg_m": 37.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X10",
+      "tanim": "W 8x10",
+      "kg_m": 14.88,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X13",
+      "tanim": "W 8x13",
+      "kg_m": 19.35,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X15",
+      "tanim": "W 8x15",
+      "kg_m": 22.32,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X18",
+      "tanim": "W 8x18",
+      "kg_m": 26.79,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X21",
+      "tanim": "W 8x21",
+      "kg_m": 31.25,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X24",
+      "tanim": "W 8x24",
+      "kg_m": 35.72,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X28",
+      "tanim": "W 8x28",
+      "kg_m": 41.67,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X31",
+      "tanim": "W 8x31",
+      "kg_m": 46.13,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X35",
+      "tanim": "W 8x35",
+      "kg_m": 52.09,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X40",
+      "tanim": "W 8x40",
+      "kg_m": 59.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X48",
+      "tanim": "W 8x48",
+      "kg_m": 71.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X58",
+      "tanim": "W 8x58",
+      "kg_m": 86.31,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W8X67",
+      "tanim": "W 8x67",
+      "kg_m": 99.71,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X12",
+      "tanim": "W 10x12",
+      "kg_m": 17.86,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X15",
+      "tanim": "W 10x15",
+      "kg_m": 22.32,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X17",
+      "tanim": "W 10x17",
+      "kg_m": 25.3,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X19",
+      "tanim": "W 10x19",
+      "kg_m": 28.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X22",
+      "tanim": "W 10x22",
+      "kg_m": 32.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X26",
+      "tanim": "W 10x26",
+      "kg_m": 38.69,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X30",
+      "tanim": "W 10x30",
+      "kg_m": 44.64,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X33",
+      "tanim": "W 10x33",
+      "kg_m": 49.11,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X39",
+      "tanim": "W 10x39",
+      "kg_m": 58.04,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X45",
+      "tanim": "W 10x45",
+      "kg_m": 66.97,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X49",
+      "tanim": "W 10x49",
+      "kg_m": 72.92,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X54",
+      "tanim": "W 10x54",
+      "kg_m": 80.36,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X60",
+      "tanim": "W 10x60",
+      "kg_m": 89.29,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X68",
+      "tanim": "W 10x68",
+      "kg_m": 101.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X77",
+      "tanim": "W 10x77",
+      "kg_m": 114.59,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X88",
+      "tanim": "W 10x88",
+      "kg_m": 130.96,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X100",
+      "tanim": "W 10x100",
+      "kg_m": 148.82,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W10X112",
+      "tanim": "W 10x112",
+      "kg_m": 166.67,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X14",
+      "tanim": "W 12x14",
+      "kg_m": 20.83,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X16",
+      "tanim": "W 12x16",
+      "kg_m": 23.81,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X19",
+      "tanim": "W 12x19",
+      "kg_m": 28.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X22",
+      "tanim": "W 12x22",
+      "kg_m": 32.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X26",
+      "tanim": "W 12x26",
+      "kg_m": 38.69,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X30",
+      "tanim": "W 12x30",
+      "kg_m": 44.64,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X35",
+      "tanim": "W 12x35",
+      "kg_m": 52.09,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X40",
+      "tanim": "W 12x40",
+      "kg_m": 59.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X45",
+      "tanim": "W 12x45",
+      "kg_m": 66.97,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X50",
+      "tanim": "W 12x50",
+      "kg_m": 74.41,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X53",
+      "tanim": "W 12x53",
+      "kg_m": 78.87,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X58",
+      "tanim": "W 12x58",
+      "kg_m": 86.31,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X65",
+      "tanim": "W 12x65",
+      "kg_m": 96.73,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X72",
+      "tanim": "W 12x72",
+      "kg_m": 107.15,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X79",
+      "tanim": "W 12x79",
+      "kg_m": 117.56,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X87",
+      "tanim": "W 12x87",
+      "kg_m": 129.47,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X96",
+      "tanim": "W 12x96",
+      "kg_m": 142.86,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X106",
+      "tanim": "W 12x106",
+      "kg_m": 157.75,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X120",
+      "tanim": "W 12x120",
+      "kg_m": 178.58,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X136",
+      "tanim": "W 12x136",
+      "kg_m": 202.39,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X152",
+      "tanim": "W 12x152",
+      "kg_m": 226.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X170",
+      "tanim": "W 12x170",
+      "kg_m": 252.99,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X190",
+      "tanim": "W 12x190",
+      "kg_m": 282.75,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X210",
+      "tanim": "W 12x210",
+      "kg_m": 312.51,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X230",
+      "tanim": "W 12x230",
+      "kg_m": 342.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X252",
+      "tanim": "W 12x252",
+      "kg_m": 375.02,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X279",
+      "tanim": "W 12x279",
+      "kg_m": 415.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X305",
+      "tanim": "W 12x305",
+      "kg_m": 453.89,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W12X336",
+      "tanim": "W 12x336",
+      "kg_m": 500.02,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X22",
+      "tanim": "W 14x22",
+      "kg_m": 32.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X26",
+      "tanim": "W 14x26",
+      "kg_m": 38.69,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X30",
+      "tanim": "W 14x30",
+      "kg_m": 44.64,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X34",
+      "tanim": "W 14x34",
+      "kg_m": 50.6,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X38",
+      "tanim": "W 14x38",
+      "kg_m": 56.55,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X43",
+      "tanim": "W 14x43",
+      "kg_m": 63.99,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X48",
+      "tanim": "W 14x48",
+      "kg_m": 71.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X53",
+      "tanim": "W 14x53",
+      "kg_m": 78.87,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X61",
+      "tanim": "W 14x61",
+      "kg_m": 90.78,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X68",
+      "tanim": "W 14x68",
+      "kg_m": 101.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X74",
+      "tanim": "W 14x74",
+      "kg_m": 110.12,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X82",
+      "tanim": "W 14x82",
+      "kg_m": 122.03,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X90",
+      "tanim": "W 14x90",
+      "kg_m": 133.93,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X99",
+      "tanim": "W 14x99",
+      "kg_m": 147.33,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X109",
+      "tanim": "W 14x109",
+      "kg_m": 162.21,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X120",
+      "tanim": "W 14x120",
+      "kg_m": 178.58,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X132",
+      "tanim": "W 14x132",
+      "kg_m": 196.44,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X145",
+      "tanim": "W 14x145",
+      "kg_m": 215.78,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X159",
+      "tanim": "W 14x159",
+      "kg_m": 236.62,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X176",
+      "tanim": "W 14x176",
+      "kg_m": 261.92,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X193",
+      "tanim": "W 14x193",
+      "kg_m": 287.22,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X211",
+      "tanim": "W 14x211",
+      "kg_m": 314.0,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X233",
+      "tanim": "W 14x233",
+      "kg_m": 346.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X257",
+      "tanim": "W 14x257",
+      "kg_m": 382.46,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X283",
+      "tanim": "W 14x283",
+      "kg_m": 421.15,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X311",
+      "tanim": "W 14x311",
+      "kg_m": 462.82,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X342",
+      "tanim": "W 14x342",
+      "kg_m": 508.95,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X370",
+      "tanim": "W 14x370",
+      "kg_m": 550.62,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X398",
+      "tanim": "W 14x398",
+      "kg_m": 592.29,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X426",
+      "tanim": "W 14x426",
+      "kg_m": 633.96,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X455",
+      "tanim": "W 14x455",
+      "kg_m": 677.11,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X500",
+      "tanim": "W 14x500",
+      "kg_m": 744.08,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X550",
+      "tanim": "W 14x550",
+      "kg_m": 818.49,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X605",
+      "tanim": "W 14x605",
+      "kg_m": 900.34,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X665",
+      "tanim": "W 14x665",
+      "kg_m": 989.63,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W14X730",
+      "tanim": "W 14x730",
+      "kg_m": 1086.36,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X26",
+      "tanim": "W 16x26",
+      "kg_m": 38.69,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X31",
+      "tanim": "W 16x31",
+      "kg_m": 46.13,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X36",
+      "tanim": "W 16x36",
+      "kg_m": 53.57,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X40",
+      "tanim": "W 16x40",
+      "kg_m": 59.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X45",
+      "tanim": "W 16x45",
+      "kg_m": 66.97,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X50",
+      "tanim": "W 16x50",
+      "kg_m": 74.41,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X57",
+      "tanim": "W 16x57",
+      "kg_m": 84.83,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X67",
+      "tanim": "W 16x67",
+      "kg_m": 99.71,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X77",
+      "tanim": "W 16x77",
+      "kg_m": 114.59,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X89",
+      "tanim": "W 16x89",
+      "kg_m": 132.45,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W16X100",
+      "tanim": "W 16x100",
+      "kg_m": 148.82,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X35",
+      "tanim": "W 18x35",
+      "kg_m": 52.09,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X40",
+      "tanim": "W 18x40",
+      "kg_m": 59.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X46",
+      "tanim": "W 18x46",
+      "kg_m": 68.46,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X50",
+      "tanim": "W 18x50",
+      "kg_m": 74.41,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X55",
+      "tanim": "W 18x55",
+      "kg_m": 81.85,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X60",
+      "tanim": "W 18x60",
+      "kg_m": 89.29,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X65",
+      "tanim": "W 18x65",
+      "kg_m": 96.73,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X71",
+      "tanim": "W 18x71",
+      "kg_m": 105.66,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X76",
+      "tanim": "W 18x76",
+      "kg_m": 113.1,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X86",
+      "tanim": "W 18x86",
+      "kg_m": 127.98,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X97",
+      "tanim": "W 18x97",
+      "kg_m": 144.35,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X106",
+      "tanim": "W 18x106",
+      "kg_m": 157.75,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X119",
+      "tanim": "W 18x119",
+      "kg_m": 177.09,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X130",
+      "tanim": "W 18x130",
+      "kg_m": 193.46,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X143",
+      "tanim": "W 18x143",
+      "kg_m": 212.81,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X158",
+      "tanim": "W 18x158",
+      "kg_m": 235.13,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X175",
+      "tanim": "W 18x175",
+      "kg_m": 260.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X192",
+      "tanim": "W 18x192",
+      "kg_m": 285.73,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X211",
+      "tanim": "W 18x211",
+      "kg_m": 314.0,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X234",
+      "tanim": "W 18x234",
+      "kg_m": 348.23,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X258",
+      "tanim": "W 18x258",
+      "kg_m": 383.95,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X283",
+      "tanim": "W 18x283",
+      "kg_m": 421.15,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W18X311",
+      "tanim": "W 18x311",
+      "kg_m": 462.82,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X44",
+      "tanim": "W 21x44",
+      "kg_m": 65.48,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X48",
+      "tanim": "W 21x48",
+      "kg_m": 71.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X50",
+      "tanim": "W 21x50",
+      "kg_m": 74.41,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X57",
+      "tanim": "W 21x57",
+      "kg_m": 84.83,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X62",
+      "tanim": "W 21x62",
+      "kg_m": 92.27,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X68",
+      "tanim": "W 21x68",
+      "kg_m": 101.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X73",
+      "tanim": "W 21x73",
+      "kg_m": 108.64,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X83",
+      "tanim": "W 21x83",
+      "kg_m": 123.52,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X93",
+      "tanim": "W 21x93",
+      "kg_m": 138.4,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X101",
+      "tanim": "W 21x101",
+      "kg_m": 150.3,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X111",
+      "tanim": "W 21x111",
+      "kg_m": 165.19,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X122",
+      "tanim": "W 21x122",
+      "kg_m": 181.56,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X132",
+      "tanim": "W 21x132",
+      "kg_m": 196.44,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X147",
+      "tanim": "W 21x147",
+      "kg_m": 218.76,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X166",
+      "tanim": "W 21x166",
+      "kg_m": 247.04,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X182",
+      "tanim": "W 21x182",
+      "kg_m": 270.85,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X201",
+      "tanim": "W 21x201",
+      "kg_m": 299.12,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X223",
+      "tanim": "W 21x223",
+      "kg_m": 331.86,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X248",
+      "tanim": "W 21x248",
+      "kg_m": 369.06,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W21X275",
+      "tanim": "W 21x275",
+      "kg_m": 409.25,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X55",
+      "tanim": "W 24x55",
+      "kg_m": 81.85,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X62",
+      "tanim": "W 24x62",
+      "kg_m": 92.27,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X68",
+      "tanim": "W 24x68",
+      "kg_m": 101.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X76",
+      "tanim": "W 24x76",
+      "kg_m": 113.1,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X84",
+      "tanim": "W 24x84",
+      "kg_m": 125.01,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X94",
+      "tanim": "W 24x94",
+      "kg_m": 139.89,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X103",
+      "tanim": "W 24x103",
+      "kg_m": 153.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X104",
+      "tanim": "W 24x104",
+      "kg_m": 154.77,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X117",
+      "tanim": "W 24x117",
+      "kg_m": 174.12,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X131",
+      "tanim": "W 24x131",
+      "kg_m": 194.95,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X146",
+      "tanim": "W 24x146",
+      "kg_m": 217.27,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X162",
+      "tanim": "W 24x162",
+      "kg_m": 241.08,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X176",
+      "tanim": "W 24x176",
+      "kg_m": 261.92,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X192",
+      "tanim": "W 24x192",
+      "kg_m": 285.73,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X207",
+      "tanim": "W 24x207",
+      "kg_m": 308.05,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X229",
+      "tanim": "W 24x229",
+      "kg_m": 340.79,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X250",
+      "tanim": "W 24x250",
+      "kg_m": 372.04,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X279",
+      "tanim": "W 24x279",
+      "kg_m": 415.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X306",
+      "tanim": "W 24x306",
+      "kg_m": 455.38,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X335",
+      "tanim": "W 24x335",
+      "kg_m": 498.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W24X370",
+      "tanim": "W 24x370",
+      "kg_m": 550.62,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X84",
+      "tanim": "W 27x84",
+      "kg_m": 125.01,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X94",
+      "tanim": "W 27x94",
+      "kg_m": 139.89,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X102",
+      "tanim": "W 27x102",
+      "kg_m": 151.79,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X114",
+      "tanim": "W 27x114",
+      "kg_m": 169.65,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X129",
+      "tanim": "W 27x129",
+      "kg_m": 191.97,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X146",
+      "tanim": "W 27x146",
+      "kg_m": 217.27,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X161",
+      "tanim": "W 27x161",
+      "kg_m": 239.59,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X178",
+      "tanim": "W 27x178",
+      "kg_m": 264.89,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X194",
+      "tanim": "W 27x194",
+      "kg_m": 288.7,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X217",
+      "tanim": "W 27x217",
+      "kg_m": 322.93,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X236",
+      "tanim": "W 27x236",
+      "kg_m": 351.21,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X258",
+      "tanim": "W 27x258",
+      "kg_m": 383.95,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X281",
+      "tanim": "W 27x281",
+      "kg_m": 418.17,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X307",
+      "tanim": "W 27x307",
+      "kg_m": 456.87,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X336",
+      "tanim": "W 27x336",
+      "kg_m": 500.02,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W27X368",
+      "tanim": "W 27x368",
+      "kg_m": 547.64,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X90",
+      "tanim": "W 30x90",
+      "kg_m": 133.93,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X99",
+      "tanim": "W 30x99",
+      "kg_m": 147.33,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X108",
+      "tanim": "W 30x108",
+      "kg_m": 160.72,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X116",
+      "tanim": "W 30x116",
+      "kg_m": 172.63,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X124",
+      "tanim": "W 30x124",
+      "kg_m": 184.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X132",
+      "tanim": "W 30x132",
+      "kg_m": 196.44,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X148",
+      "tanim": "W 30x148",
+      "kg_m": 220.25,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X173",
+      "tanim": "W 30x173",
+      "kg_m": 257.45,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X191",
+      "tanim": "W 30x191",
+      "kg_m": 284.24,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X211",
+      "tanim": "W 30x211",
+      "kg_m": 314.0,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X235",
+      "tanim": "W 30x235",
+      "kg_m": 349.72,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X261",
+      "tanim": "W 30x261",
+      "kg_m": 388.41,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X292",
+      "tanim": "W 30x292",
+      "kg_m": 434.54,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X326",
+      "tanim": "W 30x326",
+      "kg_m": 485.14,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X357",
+      "tanim": "W 30x357",
+      "kg_m": 531.27,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W30X391",
+      "tanim": "W 30x391",
+      "kg_m": 581.87,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X118",
+      "tanim": "W 33x118",
+      "kg_m": 175.6,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X130",
+      "tanim": "W 33x130",
+      "kg_m": 193.46,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X141",
+      "tanim": "W 33x141",
+      "kg_m": 209.83,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X152",
+      "tanim": "W 33x152",
+      "kg_m": 226.2,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X169",
+      "tanim": "W 33x169",
+      "kg_m": 251.5,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X201",
+      "tanim": "W 33x201",
+      "kg_m": 299.12,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X221",
+      "tanim": "W 33x221",
+      "kg_m": 328.88,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X241",
+      "tanim": "W 33x241",
+      "kg_m": 358.65,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X263",
+      "tanim": "W 33x263",
+      "kg_m": 391.39,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X291",
+      "tanim": "W 33x291",
+      "kg_m": 433.06,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X318",
+      "tanim": "W 33x318",
+      "kg_m": 473.24,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X354",
+      "tanim": "W 33x354",
+      "kg_m": 526.81,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W33X386",
+      "tanim": "W 33x386",
+      "kg_m": 574.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X135",
+      "tanim": "W 36x135",
+      "kg_m": 200.9,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X150",
+      "tanim": "W 36x150",
+      "kg_m": 223.22,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X160",
+      "tanim": "W 36x160",
+      "kg_m": 238.11,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X170",
+      "tanim": "W 36x170",
+      "kg_m": 252.99,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X182",
+      "tanim": "W 36x182",
+      "kg_m": 270.85,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X194",
+      "tanim": "W 36x194",
+      "kg_m": 288.7,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X210",
+      "tanim": "W 36x210",
+      "kg_m": 312.51,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X231",
+      "tanim": "W 36x231",
+      "kg_m": 343.77,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X232",
+      "tanim": "W 36x232",
+      "kg_m": 345.25,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X245",
+      "tanim": "W 36x245",
+      "kg_m": 364.6,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X262",
+      "tanim": "W 36x262",
+      "kg_m": 389.9,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X282",
+      "tanim": "W 36x282",
+      "kg_m": 419.66,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X302",
+      "tanim": "W 36x302",
+      "kg_m": 449.43,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X330",
+      "tanim": "W 36x330",
+      "kg_m": 491.09,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X361",
+      "tanim": "W 36x361",
+      "kg_m": 537.23,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X395",
+      "tanim": "W 36x395",
+      "kg_m": 587.82,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X441",
+      "tanim": "W 36x441",
+      "kg_m": 656.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X487",
+      "tanim": "W 36x487",
+      "kg_m": 724.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X529",
+      "tanim": "W 36x529",
+      "kg_m": 787.24,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X652",
+      "tanim": "W 36x652",
+      "kg_m": 970.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X748",
+      "tanim": "W 36x748",
+      "kg_m": 1113.15,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X853",
+      "tanim": "W 36x853",
+      "kg_m": 1269.4,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W36X925",
+      "tanim": "W 36x925",
+      "kg_m": 1376.55,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X149",
+      "tanim": "W 40x149",
+      "kg_m": 221.74,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X167",
+      "tanim": "W 40x167",
+      "kg_m": 248.52,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X183",
+      "tanim": "W 40x183",
+      "kg_m": 272.33,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X199",
+      "tanim": "W 40x199",
+      "kg_m": 296.14,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X211",
+      "tanim": "W 40x211",
+      "kg_m": 314.0,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X215",
+      "tanim": "W 40x215",
+      "kg_m": 319.96,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X235",
+      "tanim": "W 40x235",
+      "kg_m": 349.72,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X249",
+      "tanim": "W 40x249",
+      "kg_m": 370.55,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X264",
+      "tanim": "W 40x264",
+      "kg_m": 392.88,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X277",
+      "tanim": "W 40x277",
+      "kg_m": 412.22,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X278",
+      "tanim": "W 40x278",
+      "kg_m": 413.71,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X297",
+      "tanim": "W 40x297",
+      "kg_m": 441.98,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X324",
+      "tanim": "W 40x324",
+      "kg_m": 482.17,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X362",
+      "tanim": "W 40x362",
+      "kg_m": 538.72,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X372",
+      "tanim": "W 40x372",
+      "kg_m": 553.6,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X397",
+      "tanim": "W 40x397",
+      "kg_m": 590.8,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X431",
+      "tanim": "W 40x431",
+      "kg_m": 641.4,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X503",
+      "tanim": "W 40x503",
+      "kg_m": 748.55,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W40X593",
+      "tanim": "W 40x593",
+      "kg_m": 882.48,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W44X230",
+      "tanim": "W 44x230",
+      "kg_m": 342.28,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W44X262",
+      "tanim": "W 44x262",
+      "kg_m": 389.9,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W44X290",
+      "tanim": "W 44x290",
+      "kg_m": 431.57,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "W44X335",
+      "tanim": "W 44x335",
+      "kg_m": 498.53,
+      "tip": "W (AISC)"
+    },
+    {
+      "kod": "S3X5_7",
+      "tanim": "S 3x5.7",
+      "kg_m": 8.48,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S3X7_5",
+      "tanim": "S 3x7.5",
+      "kg_m": 11.16,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S4X7_7",
+      "tanim": "S 4x7.7",
+      "kg_m": 11.46,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S4X9_5",
+      "tanim": "S 4x9.5",
+      "kg_m": 14.14,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S5X10",
+      "tanim": "S 5x10",
+      "kg_m": 14.88,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S5X14_75",
+      "tanim": "S 5x14.75",
+      "kg_m": 21.95,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S6X12_5",
+      "tanim": "S 6x12.5",
+      "kg_m": 18.6,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S6X17_25",
+      "tanim": "S 6x17.25",
+      "kg_m": 25.67,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S8X18_4",
+      "tanim": "S 8x18.4",
+      "kg_m": 27.38,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S8X23",
+      "tanim": "S 8x23",
+      "kg_m": 34.23,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S10X25_4",
+      "tanim": "S 10x25.4",
+      "kg_m": 37.8,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S10X35",
+      "tanim": "S 10x35",
+      "kg_m": 52.09,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S12X31_8",
+      "tanim": "S 12x31.8",
+      "kg_m": 47.32,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S12X35",
+      "tanim": "S 12x35",
+      "kg_m": 52.09,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S12X40_8",
+      "tanim": "S 12x40.8",
+      "kg_m": 60.72,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S12X50",
+      "tanim": "S 12x50",
+      "kg_m": 74.41,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S15X42_9",
+      "tanim": "S 15x42.9",
+      "kg_m": 63.84,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S15X50",
+      "tanim": "S 15x50",
+      "kg_m": 74.41,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S18X54_7",
+      "tanim": "S 18x54.7",
+      "kg_m": 81.4,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S18X70",
+      "tanim": "S 18x70",
+      "kg_m": 104.17,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S20X66",
+      "tanim": "S 20x66",
+      "kg_m": 98.22,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S20X75",
+      "tanim": "S 20x75",
+      "kg_m": 111.61,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S20X86",
+      "tanim": "S 20x86",
+      "kg_m": 127.98,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S20X96",
+      "tanim": "S 20x96",
+      "kg_m": 142.86,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S24X80",
+      "tanim": "S 24x80",
+      "kg_m": 119.05,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S24X90",
+      "tanim": "S 24x90",
+      "kg_m": 133.93,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S24X100",
+      "tanim": "S 24x100",
+      "kg_m": 148.82,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S24X106",
+      "tanim": "S 24x106",
+      "kg_m": 157.75,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "S24X121",
+      "tanim": "S 24x121",
+      "kg_m": 180.07,
+      "tip": "S (AISC)"
+    },
+    {
+      "kod": "C3X4_1",
+      "tanim": "C 3x4.1",
+      "kg_m": 6.1,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C3X5",
+      "tanim": "C 3x5",
+      "kg_m": 7.44,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C3X6",
+      "tanim": "C 3x6",
+      "kg_m": 8.93,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C4X5_4",
+      "tanim": "C 4x5.4",
+      "kg_m": 8.04,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C4X7_25",
+      "tanim": "C 4x7.25",
+      "kg_m": 10.79,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C5X6_7",
+      "tanim": "C 5x6.7",
+      "kg_m": 9.97,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C5X9",
+      "tanim": "C 5x9",
+      "kg_m": 13.39,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C6X8_2",
+      "tanim": "C 6x8.2",
+      "kg_m": 12.2,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C6X10_5",
+      "tanim": "C 6x10.5",
+      "kg_m": 15.63,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C6X13",
+      "tanim": "C 6x13",
+      "kg_m": 19.35,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C7X9_8",
+      "tanim": "C 7x9.8",
+      "kg_m": 14.58,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C7X12_25",
+      "tanim": "C 7x12.25",
+      "kg_m": 18.23,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C7X14_75",
+      "tanim": "C 7x14.75",
+      "kg_m": 21.95,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C8X11_5",
+      "tanim": "C 8x11.5",
+      "kg_m": 17.11,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C8X13_75",
+      "tanim": "C 8x13.75",
+      "kg_m": 20.46,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C8X18_75",
+      "tanim": "C 8x18.75",
+      "kg_m": 27.9,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C9X13_4",
+      "tanim": "C 9x13.4",
+      "kg_m": 19.94,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C9X15",
+      "tanim": "C 9x15",
+      "kg_m": 22.32,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C9X20",
+      "tanim": "C 9x20",
+      "kg_m": 29.76,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C10X15_3",
+      "tanim": "C 10x15.3",
+      "kg_m": 22.77,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C10X20",
+      "tanim": "C 10x20",
+      "kg_m": 29.76,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C10X25",
+      "tanim": "C 10x25",
+      "kg_m": 37.2,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C10X30",
+      "tanim": "C 10x30",
+      "kg_m": 44.64,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C12X20_7",
+      "tanim": "C 12x20.7",
+      "kg_m": 30.8,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C12X25",
+      "tanim": "C 12x25",
+      "kg_m": 37.2,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C12X30",
+      "tanim": "C 12x30",
+      "kg_m": 44.64,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C15X33_9",
+      "tanim": "C 15x33.9",
+      "kg_m": 50.45,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C15X40",
+      "tanim": "C 15x40",
+      "kg_m": 59.53,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "C15X50",
+      "tanim": "C 15x50",
+      "kg_m": 74.41,
+      "tip": "C (AISC)"
+    },
+    {
+      "kod": "HP8X36",
+      "tanim": "HP 8x36",
+      "kg_m": 53.57,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP10X42",
+      "tanim": "HP 10x42",
+      "kg_m": 62.5,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP10X57",
+      "tanim": "HP 10x57",
+      "kg_m": 84.83,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP12X53",
+      "tanim": "HP 12x53",
+      "kg_m": 78.87,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP12X63",
+      "tanim": "HP 12x63",
+      "kg_m": 93.75,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP12X74",
+      "tanim": "HP 12x74",
+      "kg_m": 110.12,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP12X84",
+      "tanim": "HP 12x84",
+      "kg_m": 125.01,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP14X73",
+      "tanim": "HP 14x73",
+      "kg_m": 108.64,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP14X89",
+      "tanim": "HP 14x89",
+      "kg_m": 132.45,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP14X102",
+      "tanim": "HP 14x102",
+      "kg_m": 151.79,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "HP14X117",
+      "tanim": "HP 14x117",
+      "kg_m": 174.12,
+      "tip": "HP (AISC)"
+    },
+    {
+      "kod": "UB127x76X13",
+      "tanim": "UB 127x76x13",
+      "kg_m": 13,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB152x89X16",
+      "tanim": "UB 152x89x16",
+      "kg_m": 16,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB178x102X19",
+      "tanim": "UB 178x102x19",
+      "kg_m": 19,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB203x102X23",
+      "tanim": "UB 203x102x23",
+      "kg_m": 23,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB203x133X25",
+      "tanim": "UB 203x133x25",
+      "kg_m": 25,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB203x133X30",
+      "tanim": "UB 203x133x30",
+      "kg_m": 30,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x102X22",
+      "tanim": "UB 254x102x22",
+      "kg_m": 22,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x102X25",
+      "tanim": "UB 254x102x25",
+      "kg_m": 25,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x102X28",
+      "tanim": "UB 254x102x28",
+      "kg_m": 28,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x146X31",
+      "tanim": "UB 254x146x31",
+      "kg_m": 31,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x146X37",
+      "tanim": "UB 254x146x37",
+      "kg_m": 37,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB254x146X43",
+      "tanim": "UB 254x146x43",
+      "kg_m": 43,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x102X25",
+      "tanim": "UB 305x102x25",
+      "kg_m": 25,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x102X28",
+      "tanim": "UB 305x102x28",
+      "kg_m": 28,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x102X33",
+      "tanim": "UB 305x102x33",
+      "kg_m": 33,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x127X37",
+      "tanim": "UB 305x127x37",
+      "kg_m": 37,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x127X42",
+      "tanim": "UB 305x127x42",
+      "kg_m": 42,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x127X48",
+      "tanim": "UB 305x127x48",
+      "kg_m": 48,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x165X40",
+      "tanim": "UB 305x165x40",
+      "kg_m": 40,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x165X46",
+      "tanim": "UB 305x165x46",
+      "kg_m": 46,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB305x165X54",
+      "tanim": "UB 305x165x54",
+      "kg_m": 54,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x127X33",
+      "tanim": "UB 356x127x33",
+      "kg_m": 33,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x127X39",
+      "tanim": "UB 356x127x39",
+      "kg_m": 39,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x171X45",
+      "tanim": "UB 356x171x45",
+      "kg_m": 45,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x171X51",
+      "tanim": "UB 356x171x51",
+      "kg_m": 51,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x171X57",
+      "tanim": "UB 356x171x57",
+      "kg_m": 57,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB356x171X67",
+      "tanim": "UB 356x171x67",
+      "kg_m": 67,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x140X39",
+      "tanim": "UB 406x140x39",
+      "kg_m": 39,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x140X46",
+      "tanim": "UB 406x140x46",
+      "kg_m": 46,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x178X54",
+      "tanim": "UB 406x178x54",
+      "kg_m": 54,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x178X60",
+      "tanim": "UB 406x178x60",
+      "kg_m": 60,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x178X67",
+      "tanim": "UB 406x178x67",
+      "kg_m": 67,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB406x178X74",
+      "tanim": "UB 406x178x74",
+      "kg_m": 74,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x152X52",
+      "tanim": "UB 457x152x52",
+      "kg_m": 52,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x152X60",
+      "tanim": "UB 457x152x60",
+      "kg_m": 60,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x152X67",
+      "tanim": "UB 457x152x67",
+      "kg_m": 67,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x152X74",
+      "tanim": "UB 457x152x74",
+      "kg_m": 74,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x152X82",
+      "tanim": "UB 457x152x82",
+      "kg_m": 82,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x191X67",
+      "tanim": "UB 457x191x67",
+      "kg_m": 67,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x191X74",
+      "tanim": "UB 457x191x74",
+      "kg_m": 74,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x191X82",
+      "tanim": "UB 457x191x82",
+      "kg_m": 82,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x191X89",
+      "tanim": "UB 457x191x89",
+      "kg_m": 89,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB457x191X98",
+      "tanim": "UB 457x191x98",
+      "kg_m": 98,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB533x210X82",
+      "tanim": "UB 533x210x82",
+      "kg_m": 82,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB533x210X92",
+      "tanim": "UB 533x210x92",
+      "kg_m": 92,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB533x210X101",
+      "tanim": "UB 533x210x101",
+      "kg_m": 101,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB533x210X109",
+      "tanim": "UB 533x210x109",
+      "kg_m": 109,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB533x210X122",
+      "tanim": "UB 533x210x122",
+      "kg_m": 122,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x229X101",
+      "tanim": "UB 610x229x101",
+      "kg_m": 101,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x229X113",
+      "tanim": "UB 610x229x113",
+      "kg_m": 113,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x229X125",
+      "tanim": "UB 610x229x125",
+      "kg_m": 125,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x229X140",
+      "tanim": "UB 610x229x140",
+      "kg_m": 140,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x305X149",
+      "tanim": "UB 610x305x149",
+      "kg_m": 149,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x305X179",
+      "tanim": "UB 610x305x179",
+      "kg_m": 179,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB610x305X238",
+      "tanim": "UB 610x305x238",
+      "kg_m": 238,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB686x254X125",
+      "tanim": "UB 686x254x125",
+      "kg_m": 125,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB686x254X140",
+      "tanim": "UB 686x254x140",
+      "kg_m": 140,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB686x254X152",
+      "tanim": "UB 686x254x152",
+      "kg_m": 152,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB686x254X170",
+      "tanim": "UB 686x254x170",
+      "kg_m": 170,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB762x267X147",
+      "tanim": "UB 762x267x147",
+      "kg_m": 147,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB762x267X173",
+      "tanim": "UB 762x267x173",
+      "kg_m": 173,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB762x267X197",
+      "tanim": "UB 762x267x197",
+      "kg_m": 197,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB838x292X176",
+      "tanim": "UB 838x292x176",
+      "kg_m": 176,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB838x292X194",
+      "tanim": "UB 838x292x194",
+      "kg_m": 194,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB838x292X226",
+      "tanim": "UB 838x292x226",
+      "kg_m": 226,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x305X201",
+      "tanim": "UB 914x305x201",
+      "kg_m": 201,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x305X224",
+      "tanim": "UB 914x305x224",
+      "kg_m": 224,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x305X253",
+      "tanim": "UB 914x305x253",
+      "kg_m": 253,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x305X289",
+      "tanim": "UB 914x305x289",
+      "kg_m": 289,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x419X343",
+      "tanim": "UB 914x419x343",
+      "kg_m": 343,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UB914x419X388",
+      "tanim": "UB 914x419x388",
+      "kg_m": 388,
+      "tip": "UB (BS)"
+    },
+    {
+      "kod": "UC152x152X23",
+      "tanim": "UC 152x152x23",
+      "kg_m": 23,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC152x152X30",
+      "tanim": "UC 152x152x30",
+      "kg_m": 30,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC152x152X37",
+      "tanim": "UC 152x152x37",
+      "kg_m": 37,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC203x203X46",
+      "tanim": "UC 203x203x46",
+      "kg_m": 46,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC203x203X52",
+      "tanim": "UC 203x203x52",
+      "kg_m": 52,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC203x203X60",
+      "tanim": "UC 203x203x60",
+      "kg_m": 60,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC203x203X71",
+      "tanim": "UC 203x203x71",
+      "kg_m": 71,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC203x203X86",
+      "tanim": "UC 203x203x86",
+      "kg_m": 86,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC254x254X73",
+      "tanim": "UC 254x254x73",
+      "kg_m": 73,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC254x254X89",
+      "tanim": "UC 254x254x89",
+      "kg_m": 89,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC254x254X107",
+      "tanim": "UC 254x254x107",
+      "kg_m": 107,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC254x254X132",
+      "tanim": "UC 254x254x132",
+      "kg_m": 132,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC254x254X167",
+      "tanim": "UC 254x254x167",
+      "kg_m": 167,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X97",
+      "tanim": "UC 305x305x97",
+      "kg_m": 97,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X118",
+      "tanim": "UC 305x305x118",
+      "kg_m": 118,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X137",
+      "tanim": "UC 305x305x137",
+      "kg_m": 137,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X158",
+      "tanim": "UC 305x305x158",
+      "kg_m": 158,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X198",
+      "tanim": "UC 305x305x198",
+      "kg_m": 198,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X240",
+      "tanim": "UC 305x305x240",
+      "kg_m": 240,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC305x305X283",
+      "tanim": "UC 305x305x283",
+      "kg_m": 283,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC356x368X129",
+      "tanim": "UC 356x368x129",
+      "kg_m": 129,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC356x368X153",
+      "tanim": "UC 356x368x153",
+      "kg_m": 153,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC356x368X177",
+      "tanim": "UC 356x368x177",
+      "kg_m": 177,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "UC356x368X202",
+      "tanim": "UC 356x368x202",
+      "kg_m": 202,
+      "tip": "UC (BS)"
+    },
+    {
+      "kod": "PFC100x50X10",
+      "tanim": "PFC 100x50x10",
+      "kg_m": 10,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC125x65X15",
+      "tanim": "PFC 125x65x15",
+      "kg_m": 15,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC150x75X18",
+      "tanim": "PFC 150x75x18",
+      "kg_m": 18,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC150x90X24",
+      "tanim": "PFC 150x90x24",
+      "kg_m": 24,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC180x75X20",
+      "tanim": "PFC 180x75x20",
+      "kg_m": 20,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC180x90X26",
+      "tanim": "PFC 180x90x26",
+      "kg_m": 26,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC200x75X23",
+      "tanim": "PFC 200x75x23",
+      "kg_m": 23,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC200x90X30",
+      "tanim": "PFC 200x90x30",
+      "kg_m": 30,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC230x75X26",
+      "tanim": "PFC 230x75x26",
+      "kg_m": 26,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC230x90X32",
+      "tanim": "PFC 230x90x32",
+      "kg_m": 32,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC260x75X28",
+      "tanim": "PFC 260x75x28",
+      "kg_m": 28,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC260x90X35",
+      "tanim": "PFC 260x90x35",
+      "kg_m": 35,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC300x90X41",
+      "tanim": "PFC 300x90x41",
+      "kg_m": 41,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC300x100X46",
+      "tanim": "PFC 300x100x46",
+      "kg_m": 46,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC380x100X54",
+      "tanim": "PFC 380x100x54",
+      "kg_m": 54,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "PFC430x100X64",
+      "tanim": "PFC 430x100x64",
+      "kg_m": 64,
+      "tip": "PFC (BS)"
+    },
+    {
+      "kod": "JIS_H100x50x5x7",
+      "tanim": "JIS H 100x50x5x7",
+      "kg_m": 9.3,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H100x100x6x8",
+      "tanim": "JIS H 100x100x6x8",
+      "kg_m": 17.2,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H125x60x6x8",
+      "tanim": "JIS H 125x60x6x8",
+      "kg_m": 13.2,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H125x125x6.5x9",
+      "tanim": "JIS H 125x125x6.5x9",
+      "kg_m": 23.8,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H150x75x5x7",
+      "tanim": "JIS H 150x75x5x7",
+      "kg_m": 14.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H150x150x7x10",
+      "tanim": "JIS H 150x150x7x10",
+      "kg_m": 31.5,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H175x90x5x8",
+      "tanim": "JIS H 175x90x5x8",
+      "kg_m": 18.1,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H175x175x7.5x11",
+      "tanim": "JIS H 175x175x7.5x11",
+      "kg_m": 40.2,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H200x100x5.5x8",
+      "tanim": "JIS H 200x100x5.5x8",
+      "kg_m": 21.3,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H200x200x8x12",
+      "tanim": "JIS H 200x200x8x12",
+      "kg_m": 49.9,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H250x125x6x9",
+      "tanim": "JIS H 250x125x6x9",
+      "kg_m": 29.6,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H250x250x9x14",
+      "tanim": "JIS H 250x250x9x14",
+      "kg_m": 72.4,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H300x150x6.5x9",
+      "tanim": "JIS H 300x150x6.5x9",
+      "kg_m": 36.7,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H300x300x10x15",
+      "tanim": "JIS H 300x300x10x15",
+      "kg_m": 94.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H350x175x7x11",
+      "tanim": "JIS H 350x175x7x11",
+      "kg_m": 49.6,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H350x350x12x19",
+      "tanim": "JIS H 350x350x12x19",
+      "kg_m": 137.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H400x200x8x13",
+      "tanim": "JIS H 400x200x8x13",
+      "kg_m": 66.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H400x400x13x21",
+      "tanim": "JIS H 400x400x13x21",
+      "kg_m": 172.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H450x200x9x14",
+      "tanim": "JIS H 450x200x9x14",
+      "kg_m": 76.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H500x200x10x16",
+      "tanim": "JIS H 500x200x10x16",
+      "kg_m": 89.6,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H588x300x12x20",
+      "tanim": "JIS H 588x300x12x20",
+      "kg_m": 151.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H600x200x11x17",
+      "tanim": "JIS H 600x200x11x17",
+      "kg_m": 106.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H700x300x13x24",
+      "tanim": "JIS H 700x300x13x24",
+      "kg_m": 185.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H800x300x14x26",
+      "tanim": "JIS H 800x300x14x26",
+      "kg_m": 210.0,
+      "tip": "H (JIS)"
+    },
+    {
+      "kod": "JIS_H900x300x16x28",
+      "tanim": "JIS H 900x300x16x28",
+      "kg_m": 243.0,
+      "tip": "H (JIS)"
+    }
+  ]
+}
